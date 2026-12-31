@@ -298,8 +298,6 @@ docs/个人设置与自主学习.md,一致,28,5842,Markdown 相对路径扫描,7
 docs/五项技术完善与实测.md,一致,57,7307,Markdown 相对路径扫描,13db6759ad6c915efe4e1d1f0386197454359c26e8f16975f2358677afad47f5
 docs/代码审查与回归记录.md,一致,29,4550,Markdown 相对路径扫描,634e281b568ec8de75fb69a76349441da3ef613674e35383fe906ad980691679
 docs/原生课堂与学习闭环.md,一致,44,6839,Markdown 相对路径扫描,02914a0a2be1395e97a45f0c96b801266ae0e1dba1dce790efd85e3cd3991b00
-docs/自主学习实测与面试演示.md,一致,86,12826,Markdown 相对路径扫描,29e979421c6229dc5856ddd137f71d330783cf57165a784b8819d7f44ef1b41f
-docs/自适应教学与面试实证.md,一致,55,8263,Markdown 相对路径扫描,4cdf1818a5a36b0a9d74ada8f70d6a239cbabedb1e8aa5eaccd2c8702fe271ed
 docs/需求核对与白底课件验收.md,一致,39,6576,Markdown 相对路径扫描,d9a82d51a8fb7045a3f31428084365e1225d7f3139ae1f0cb6bfcfc61418a799
 eval/orchestration/capacity_baseline.json,仅服务器,30,474,JSON 解析,2f0425702935715c7d54c18263f359081f815cb2343daee30835035241891dfb
 eval/orchestration/classroom.ps1,一致,38,2469,PowerShell 语法,b60e989499fda373b84ff555c387cf4b8b486814be7c54e27a77846c73008c38

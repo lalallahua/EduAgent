@@ -1,72 +1,80 @@
 # EduAgent · 多智能体自适应教学系统
 
-学生写下 `return { sum: numbers.length }`，把数组的长度当成了总和。课堂该直接给出答案，还是先让他看看 `[4, -2, 7]` 为什么会返回 3？
+EduAgent 面向自主学习者。输入学习目标或上传资料后，系统会生成分章课程。学习者可以随时打断讲解、追问资料出处、和 AI 同学讨论，或退出课堂后从上次的位置继续。
 
-EduAgent 把一个学习目标或一份资料转成可交互的课程。教师、助教和 AI 同学可以围绕同一个问题展开讨论，学生在实验中预测结果、在项目里运行代码，再通过独立复测检查自己是否掌握。
+**课堂会根据学习者的表现调整下一步。** 同一句“这个地方怎么理解？”，第一次学习时可能由教师解释概念。如果上次答题暴露了尚未解决的误解，助教可以结合错题给出提示。学习者随后通过新题独立作答，系统分开记录提示后的修正与独立完成的结果。
 
-[![观看 1 分 7 秒课堂演示，从 AI 同学举手到代码验收](docs/media/cover.png)](docs/media/EduAgent-demo.mp4)
+[快速开始](#快速开始) · [课堂录像](docs/media/EduAgent-demo.mp4) · [技术架构](docs/技术架构与取舍.md) · [评测与复现](#评测与复现) · [开发手册](docs/开发与运行手册.md)
 
-**[▶ 播放 MP4](docs/media/EduAgent-demo.mp4)**　·　[离线分章播放器](docs/media/index.html)　·　[现场演示步骤](docs/主动课堂与体验验收.md#现场演示)　·　[开发与运行手册](docs/开发与运行手册.md)
+## 从一个学习目标开始
 
-> **面试时可以直接双击 `docs/media/index.html`**，无需启动服务、登录或联网。在 GitHub 上点击封面进入视频文件页，可用 Download raw file 下载 MP4。分章播放器需将整个 `docs/media` 目录保存到本地。视频为隔离测试课堂的分段录屏，配有中文字幕，无音轨。讲解做了加速，00:19 的同伴讨论来自已保存的真实课堂会话。
+以「理解图像缩放为什么会变模糊」为例，可以这样使用 EduAgent。
 
-## 一分钟看懂课堂
-
-| 时间 | 画面 | 值得观察的细节 |
+| 学习过程 | 学习者可以做什么 | 系统如何响应 |
 | --- | --- | --- |
-| 00:00 | 教师讲解数组求和 | 讲稿与课件高亮同步。讲解结束时出现可跳过的举手提示，学生没有输入辩论指令。 |
-| 00:19 | 两位 AI 同学讨论初始值 | 从 0 开始与从首项开始，对空数组会有什么不同？切到实验后，右侧仍能看到刚才的观点。 |
-| 00:28 | 预测下一步 | 累加器当前为 22，下一项是 9。学生输入 31，验证通过后进入测验。 |
-| 00:34 | 提交项目方案和代码 | 故意用数组长度求和。**00:41** 查看失败用例，含负数的数组实际返回 3，期望值为 9。 |
-| 00:48 | 修改后重新运行 | 改成从 0 开始逐项累加。**00:58** 查看最终报告，两个里程碑完成，4 项测试通过，包含空数组和单元素数组。 |
+| 制定课程 | 上传讲义，说明已有基础和学习目标 | 规划章节与知识点，生成课件、讲稿和练习。首章就绪后可以先开始学习 |
+| 进入课堂 | 暂停讲解，问“为什么这里要取四个相邻像素？” | 结合当前页面、已授权资料与历史提问作答，必要时通过分步白板解释 |
+| 参与讨论 | 比较两种插值方法，质疑某个结论 | 教师、助教或 AI 同学可以补充例子、提出反例，也可以停下来等待学习者判断 |
+| 检查理解 | 先预测结果，再回答一道换过数据的题 | 区分初次作答、提示后修正和独立复答，更新知识点掌握度 |
+| 回来复习 | 从历史错题或另一门相关课程继续 | 恢复学习位置，召回相关学习记录，通过变式题、迁移题和延迟复测检查理解 |
 
-## 课堂如何决定下一步
+[课件示例](artifacts/interface/classW.png) · [资料引用](artifacts/interface/qa5.png) · [跨课程知识图谱](artifacts/interface/graph5.png) · [自主学习流程](docs/自主学习实测.md)
 
-在「沉浸课堂」中，讲解结束、连续错答、实验预测错误和项目测试失败都可以触发决策。学生可以跳过举手提示，也可以切到「专注听课」关闭主动介入。
+## 课堂实录
+
+[![EduAgent 课堂实录，教师讲解、同伴讨论与实践反馈](docs/media/cover.png)](docs/media/EduAgent-demo.mp4)
+
+[下载视频](https://github.com/lalallahua/EduAgent/raw/refs/heads/main/docs/media/EduAgent-demo.mp4) · [离线分章播放器](docs/media/index.html) · 1 分 7 秒 · 无声中文字幕
+
+这段录像选取一节编程课，展示讲解结束后同学主动举手、不同观点的讨论，以及学习者根据反馈修正方案的过程。录像来自隔离测试课堂，讲解已加速，同伴发言取自已保存的课堂会话。离线播放时，下载整个 [docs/media](docs/media/) 目录后打开 `index.html`。
+
+## 教学决策如何工作
+
+在「沉浸课堂」中，讲解结束、连续错答、实验预测错误和项目测试失败都可以触发教学决策。学习者可以跳过当前互动，或选择「先询问我」「专注听课」调整主动介入的方式。
 
 ```mermaid
-flowchart LR
-    A[课堂事件或学生提问] --> B[读取场景、学习记忆与工具权限]
-    B --> C{Director 决策}
-    C -->|委派| D[教师 / 助教 / 同学 / 项目导师]
-    D -->|带回本次发言| C
-    C -->|操作课堂| E[板书 / 切页 / 实验 / 测验]
-    C -->|结束| F[等待学生操作]
-    E --> F
-    F -->|作答或提交代码| G[记录结果与知识状态]
-    G -->|下一次学习| B
+flowchart TD
+    A[学习目标与资料] --> B[课程大纲与分章内容]
+    B --> C[课堂事件或学习者提问]
+    C --> D{Director 选择下一步}
+    M[长期记忆与知识状态] --> D
+    D -->|委派| E[教师、助教、同学或项目导师]
+    E -->|返回发言与结果| D
+    D -->|操作课堂| F[课件、白板、实验或测验]
+    D -->|结束本轮| G[等待学习者操作]
+    F --> G
+    G -->|提问| C
+    G -->|作答与实践| H[记录证据并安排复习]
+    H --> M
 ```
 
-**实现栈**　Next.js / TypeScript · FastAPI · LangGraph · PostgreSQL / pgvector · Redis / ARQ · Docker
-
-| 工程问题 | 设计与取舍 | 代码入口 |
+| 模块 | 实现 | 代码 |
 | --- | --- | --- |
-| 谁来讲，什么时候停？ | 8 个可委派职责共用 4 个发言身份。每次委派后重新决策，可追问、补充反例或把发言权交给学生。 | [事件判断](services/agent_service/app/initiatives.py) · [角色注册](services/agent_service/app/delegation.py) · [决策图](services/agent_service/app/graph.py) |
-| 如何控制长任务？ | 每次决策和委派保存检查点，工具执行前检查权限与预算。单轮最多 5 次角色发言、18 个图节点、220 秒，异常后可从检查点恢复。 | [Harness](services/harness_runtime/app/runtime.py) · [工具权限](services/harness_runtime/app/tools.py) |
-| 课件怎样变成实验？ | 生成课程时规划讨论点、演示与检查点。前端用音频时间同步高亮和白板，服务端校验实验状态与预测。当前支持 4 类算法和 5 类参数曲线。 | [课程生成](services/generation_service/app/graph.py) · [媒体时钟](apps/web/src/app/learn/timeline.ts) · [实验引擎](services/generation_service/app/experiments.py) |
-| 项目怎样验收？ | 分里程碑保存方案、代码和测试结果。JavaScript 在断网且限制内存和 CPU 的 Docker 容器中运行，失败用例可供助教定位问题。 | [项目工作台](services/learner_service/app/workspace.py) · [执行沙箱](services/harness_runtime/app/sandbox.py) |
-| 如何判断学生是否学会？ | 压缩对话上下文，召回历史错误。区分提示后修正、独立复答、迁移应用与至少间隔 24 小时的延迟复测。 | [上下文](services/agent_service/app/context.py) · [长期记忆](services/learner_service/app/memory.py) · [复测](services/learner_service/app/study.py) |
+| 课程生成与编辑 | 课程结构、讲稿、互动节点和测验按版本保存，支持局部修改、按章生成和中断续作 | [生成图](services/generation_service/app/graph.py) · [课程编辑](services/generation_service/app/author.py) |
+| 多智能体协作 | 8 项职责复用 4 个发言身份。Director 在每次委派后根据返回内容重新选择角色、工具或结束本轮 | [课堂事件](services/agent_service/app/initiatives.py) · [委派](services/agent_service/app/delegation.py) · [决策图](services/agent_service/app/graph.py) |
+| 记忆与个性化 | 将近期对话、角色上下文与跨课学习记忆分开管理，结合答题记录和未解决错误选择教学策略 | [上下文](services/agent_service/app/context.py) · [长期记忆](services/learner_service/app/memory.py) · [学习状态](services/learner_service/app/learning.py) |
+| 多模态课堂与实践 | 用音频进度同步课件高亮和白板步骤。交互实验由服务端核对预测，编程项目在隔离容器中按里程碑验收 | [媒体时钟](apps/web/src/app/learn/timeline.ts) · [实验](services/generation_service/app/experiments.py) · [项目工作台](services/learner_service/app/workspace.py) |
+| 运行控制 | 工具按角色和场景授权，决策与委派保存检查点。单轮上限为 5 次角色发言、18 个图节点、220 秒 | [Harness](services/harness_runtime/app/runtime.py) · [工具权限](services/harness_runtime/app/tools.py) · [执行沙箱](services/harness_runtime/app/sandbox.py) |
 
-## 实测与边界
+前端使用 Next.js 和 TypeScript，后端使用 FastAPI 和 LangGraph。PostgreSQL 与 pgvector 保存业务数据和向量，Redis 与 ARQ 处理异步任务，MinIO 存储资料。
 
-**多角色讨论值得额外等待吗？** 在同一道数组初始值争议题上，动态组依次调用两位同学、助教和教师板书，主动组在两人发言后把问题交回学生。两种课堂采取了不同的结束时机。
+## 评测与复现
 
-| 争议题复测 | 单教师 | 固定双人 | 动态协作 | 开启主动教学 |
-| --- | ---: | ---: | ---: | ---: |
-| 图执行耗时 | 6.60 秒 | 9.18 秒 | 35.52 秒 | 16.03 秒 |
+| 问题 | 已记录的结果 | 证据 |
+| --- | --- | --- |
+| 历史错题会改变教学决策吗？ | 同一请求在保留未解决错误时由助教诊断，只使用对话历史时由教师直接解释 | [决策回放](artifacts/teaching/replay.json) · [自适应教学验证](docs/自适应教学与验证.md) |
+| 无人提问时课堂能主动组织讨论吗？ | 一次浏览器验收中，讲解结束触发两条角色发言和一次场景切换，刷新后未重复触发 | [浏览器记录](artifacts/pulse/live.json) · [主动课堂验收](docs/主动课堂与体验验收.md) |
+| 长对话压缩后还能保留关键事实吗？ | 80 条合成消息在短场景中由 4,532 缩至 731 tokens，保留早期错误和最近请求。计数器为 `cl100k_base` | [上下文测试](artifacts/rise/context.json) |
+| 多角色协作需要等待多久？ | 同一道争议题中，单教师 6.60 秒、固定双人 9.18 秒、动态协作 35.52 秒、开启主动教学 16.03 秒 | [四组对照](artifacts/pulse/conflict-retest.json) · [评测脚本](eval/orchestration/initiative_bench.py) |
 
-每组仅运行一次，耗时不含浏览器和语音合成。固定组对 JavaScript 空数组行为的解释仍不够严谨。这组结果说明了协作的时间成本，无法据此推断稳定延迟或真人学习收益。[评测脚本](eval/orchestration/initiative_bench.py) · [原始结果](artifacts/pulse/conflict-retest.json) · [失败案例与改进](docs/主动课堂与体验验收.md#量化结果与失败样例)
+耗时为每组一次图执行的记录，不含浏览器和语音合成，不能代表稳定延迟。系统支持独立复答、迁移应用和至少间隔 24 小时的延迟复测。现有脚本回放和[自动化测试](artifacts/pulse/tests.log)用于验证系统行为，尚无充分的真人学习数据证明教学收益。
 
-- **主动介入**　[浏览器记录](artifacts/pulse/live.json) 显示一次主动事件带来两条角色发言和一次场景切换，刷新后未重复触发。
-- **上下文压缩**　[80 条合成消息](artifacts/rise/context.json) 在短场景中由 4,532 缩至 731 tokens，保留早期错误与最近请求。使用 `cl100k_base` 计数，实际模型账单另计。
-- **回归测试**　[已有测试日志](artifacts/pulse/tests.log) 记录 119 项通过、1 条警告。视频中的 4/4 是本次示例项目的测试结果。
+## 快速开始
 
-## 本地运行
-
-仅观看演示时，保留 [docs/media](docs/media/) 文件夹中的三个文件即可。运行完整系统需要 Linux 或 WSL、Node.js 22、pnpm 10、Python 3.11、uv、Docker Compose、tmux 和 systemd 用户会话。
+运行完整系统需要 Linux 或 WSL、Node.js 22、pnpm 10、Python 3.11、uv、Docker Compose、tmux 和 systemd 用户会话。
 
 1. 在项目根目录执行 `cp -n .env.example .env`，参考 [配置示例](.env.example) 填写数据库、对话模型、向量模型及语音服务配置。课堂规划需要支持工具调用的模型。
-2. 安装依赖，准备 JavaScript 沙箱默认镜像，再启动服务。
+2. 安装依赖，准备可执行项目的沙箱镜像，再启动服务。
 
 ```bash
 pnpm install --frozen-lockfile
@@ -75,10 +83,6 @@ docker pull node:22-alpine
 bash scripts/start_local.sh
 ```
 
-3. 打开 [本地课堂](http://127.0.0.1:3000/)，登录后进入「自主学习」，开启互动讲解。可用以下主题生成一门演示课。
+3. 打开 [EduAgent](http://127.0.0.1:3000/)，登录后选择「自主学习」，输入目标或上传资料。需要编辑大纲、课件和讲稿时，进入「创建课程」。
 
-> 用 JavaScript 遍历 [4, -2, 7]，比较数组长度和累加值，解释空数组的初始值。安排累加器预测实验，再设计一个需要通过边界测试的编程项目。
-
-现场演示建议提前生成课程，用新会话播放有互动标记的讲解页。同一会话已触发的讨论节点不会因刷新再次举手。角色顺序和发言次数由当次决策决定。
-
-[详细运行与扩展说明](docs/开发与运行手册.md) · [自适应教学与面试实证](docs/自适应教学与面试实证.md) · [工程化清单与实测](docs/工程化清单与实测.md) · [技术架构与取舍](docs/技术架构与取舍.md)
+[开发与运行手册](docs/开发与运行手册.md) · [技术架构与取舍](docs/技术架构与取舍.md) · [工程化清单与实测](docs/工程化清单与实测.md)
