@@ -1,0 +1,43 @@
+{
+  "8003": [
+    "/courses/{course_id}/versions/{version_id}/author"
+  ],
+  "8004": [
+    "/study/metrics"
+  ],
+  "time": "2026-12-30T02:33:30.385148+00:00",
+  "web": "web.OyKK1h",
+  "counts": {
+    "users": 17,
+    "courses": 37,
+    "course_versions": 49,
+    "learning_events": 45,
+    "study_notes": 1,
+    "classroom_sessions": 49
+  },
+  "health": [
+    {
+      "status": "ok",
+      "service": "api-gateway"
+    },
+    {
+      "status": "ok",
+      "service": "course-service"
+    },
+    {
+      "status": "ok",
+      "service": "knowledge-service"
+    },
+    {
+      "status": "ok",
+      "service": "generation-service"
+    },
+    {
+      "status": "ok",
+      "service": "agent-service"
+    }
+  ],
+  "web_status": 200,
+  "unauthenticated_metrics": 401,
+  "unauthenticated_author": 401
+}

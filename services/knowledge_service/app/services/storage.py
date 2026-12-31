@@ -50,15 +50,22 @@ class ObjectStorage:
 
         await asyncio.to_thread(_put)
 
+    async def stat(self, key: str):
+        return await asyncio.to_thread(self.client.stat_object, self.bucket, key)
+
     async def get_bytes(
         self,
         *,
         key: str,
+        offset: int = 0,
+        length: int = 0,
     ) -> bytes:
         def _get():
             response = self.client.get_object(
                 self.bucket,
                 key,
+                offset=offset,
+                length=length,
             )
 
             try:

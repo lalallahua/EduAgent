@@ -1,6 +1,6 @@
 from uuid import UUID
 
-from sqlalchemy import delete, select
+from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from services.course_service.app.models.course import (
@@ -8,10 +8,8 @@ from services.course_service.app.models.course import (
 )
 from services.knowledge_service.app.models.knowledge import (
     Asset,
-    EvidenceRef,
     Material,
     MaterialChunk,
-    MaterialEmbedding,
     MaterialExtraction,
 )
 

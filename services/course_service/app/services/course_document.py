@@ -1,8 +1,5 @@
 from uuid import UUID
 
-from sqlalchemy import select
-from sqlalchemy.ext.asyncio import AsyncSession
-
 from eduagent_course_dsl import (
     ChapterDocument,
     CourseDocument,
@@ -14,6 +11,8 @@ from eduagent_course_dsl import (
     QuizScene,
     SlideScene,
 )
+from sqlalchemy import select
+from sqlalchemy.ext.asyncio import AsyncSession
 
 from services.course_service.app.models.course import (
     Chapter,
@@ -22,7 +21,6 @@ from services.course_service.app.models.course import (
     Scene,
     ScenePayload,
 )
-
 
 SCENE_MODEL_MAP = {
     "slide": SlideScene,
@@ -40,6 +38,16 @@ async def assemble_course_document(
     version_id: UUID,
     owner_id: UUID,
 ) -> CourseDocument:
+    document, _ = await load_course_snapshot(
+        db, course_id=course_id, version_id=version_id, owner_id=owner_id,
+    )
+    return document
+
+
+async def load_course_snapshot(
+    db: AsyncSession, *, course_id: UUID, version_id: UUID, owner_id: UUID,
+) -> tuple[CourseDocument, dict[str, dict]]:
+    """Read slide revisions and content together so queued exports keep the same snapshot."""
     stmt = (
         select(Course, CourseVersion)
         .join(
@@ -91,8 +99,13 @@ async def assemble_course_document(
     )
 
     scenes = []
+    slide_sources = {}
 
     for scene, payload in scene_result.all():
+        if scene.scene_type == "slide":
+            slide_sources[str(scene.id)] = {
+                "revision": scene.revision, "content_locale": scene.content_locale,
+            }
         model = SCENE_MODEL_MAP[
             scene.scene_type
         ]
@@ -108,7 +121,11 @@ async def assemble_course_document(
             )
         )
 
-    return CourseDocument(
+    chapter_order = {chapter.id: chapter.order_no for chapter in chapters}
+    scenes.sort(key=lambda scene: (chapter_order[scene.chapter_id], scene.order_no))
+    generated = version.generation_metadata
+
+    document = CourseDocument(
         dsl_version=version.dsl_version,
         course_metadata=CourseMetadata(
             course_id=course.id,
@@ -117,6 +134,9 @@ async def assemble_course_document(
             description=course.description,
             version_no=version.version_no,
             state=version.state,
+            ppt_mode=generated.get("ppt_mode", "course"),
+            ppt_title=generated.get("ppt_title"),
+            ppt_theme=generated.get("ppt_theme"),
         ),
         curriculum=Curriculum(
             chapters=[
@@ -127,8 +147,10 @@ async def assemble_course_document(
                 )
                 for chapter in chapters
             ],
+            concepts=generated.get("concepts", []),
         ),
         scenes=scenes,
-        agent_roster=[],
-        evidence_manifest=[],
+        agent_roster=generated.get("agent_roster", []),
+        evidence_manifest=generated.get("evidence_manifest", []),
     )
+    return document, slide_sources

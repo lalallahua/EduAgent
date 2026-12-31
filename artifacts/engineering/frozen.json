@@ -1,0 +1,633 @@
+{
+  "at": "2026-12-29T12:14:57.205605+00:00",
+  "routing": {
+    "teacher_only": {
+      "n": 20,
+      "hits": 7,
+      "misses": [
+        {
+          "question": "这段循环为什么这样写？",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "这段循环为什么这样写？",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "请助教讲讲初始化",
+          "level": "stuck",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "TA, explain the first step",
+          "level": "stuck",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "只给一个提示",
+          "level": "stuck",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "Give me a hint",
+          "level": "secure",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "Skeptical classmate, challenge the claim",
+          "level": "new",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "What is an accumulator?",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "What is an accumulator?",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "Could I get a clue?",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "我还是没弄懂，能引导我一下吗？",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "能请质疑型同学举例吗？",
+          "level": "new",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "请分析型同学举例",
+          "level": "secure",
+          "expected": "analysis",
+          "actual": "teacher"
+        }
+      ],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 6,
+        "accuracy": 0.3333
+      }
+    },
+    "history": {
+      "n": 20,
+      "hits": 16,
+      "misses": [
+        {
+          "question": "这段循环为什么这样写？",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "这段循环为什么这样写？",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "What is an accumulator?",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "What is an accumulator?",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        }
+      ],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 18,
+        "accuracy": 1.0
+      }
+    },
+    "adaptive": {
+      "n": 20,
+      "hits": 20,
+      "misses": [],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 18,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "phrase_probe": {
+    "teacher_only": {
+      "n": 10,
+      "hits": 3,
+      "misses": [
+        {
+          "question": "请引导我做第一步",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "May I have a clue before I try?",
+          "level": "secure",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "能请分析型同学说说吗",
+          "level": "new",
+          "expected": "analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "I have no clue how to begin",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "我有点卡住了",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "Explain the loop",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "Explain the loop",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        }
+      ],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 6,
+        "accuracy": 0.3333
+      }
+    },
+    "history": {
+      "n": 10,
+      "hits": 8,
+      "misses": [
+        {
+          "question": "Explain the loop",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "Explain the loop",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        }
+      ],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 18,
+        "accuracy": 1.0
+      }
+    },
+    "adaptive": {
+      "n": 10,
+      "hits": 10,
+      "misses": [],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 18,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "frozen_rule_check": {
+    "teacher_only": {
+      "n": 20,
+      "hits": 7,
+      "misses": [
+        {
+          "question": "这条边为什么不参与计算？",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "这条边为什么不参与计算？",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "@助教，能带我走一步吗",
+          "level": "stuck",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "我不知道从哪下手，别直接说答案。",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "我想先听听反方同学的观点。",
+          "level": "new",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "分析型同学，请用一组数据说明。",
+          "level": "stuck",
+          "expected": "analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "How does a queue handle a burst?",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "How does a queue handle a burst?",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "Just a nudge please, no spoilers.",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "Could the analytical classmate provide some numbers?",
+          "level": "secure",
+          "expected": "analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "@TA, help me find my first error.",
+          "level": "stuck",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "I am stuck on the second line.",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "Skeptical classmate, where does this fail?",
+          "level": "stuck",
+          "expected": "challenge",
+          "actual": "teacher"
+        }
+      ],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 6,
+        "accuracy": 0.3333
+      }
+    },
+    "history": {
+      "n": 20,
+      "hits": 13,
+      "misses": [
+        {
+          "question": "这条边为什么不参与计算？",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "这条边为什么不参与计算？",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "我不知道从哪下手，别直接说答案。",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "我想先听听反方同学的观点。",
+          "level": "new",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "How does a queue handle a burst?",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "How does a queue handle a burst?",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "Just a nudge please, no spoilers.",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        }
+      ],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 18,
+        "accuracy": 1.0
+      }
+    },
+    "adaptive": {
+      "n": 20,
+      "hits": 15,
+      "misses": [
+        {
+          "question": "我不知道从哪下手，别直接说答案。",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "我想先听听反方同学的观点。",
+          "level": "new",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "我刚才停在哪一页？",
+          "level": "secure",
+          "expected": "teacher",
+          "actual": "challenge"
+        },
+        {
+          "question": "这句话有原文依据吗？",
+          "level": "stuck",
+          "expected": "teacher",
+          "actual": "assistant+analysis"
+        },
+        {
+          "question": "Just a nudge please, no spoilers.",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        }
+      ],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 18,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "synthetic_history": [
+    {
+      "depth": 2,
+      "previous": {
+        "chars": 4386,
+        "anchor": true
+      },
+      "bounded": {
+        "chars": 1800,
+        "anchor": true
+      }
+    },
+    {
+      "depth": 8,
+      "previous": {
+        "chars": 4386,
+        "anchor": true
+      },
+      "bounded": {
+        "chars": 1800,
+        "anchor": true
+      }
+    },
+    {
+      "depth": 14,
+      "previous": {
+        "chars": 4386,
+        "anchor": true
+      },
+      "bounded": {
+        "chars": 1800,
+        "anchor": true
+      }
+    },
+    {
+      "depth": 20,
+      "previous": {
+        "chars": 4386,
+        "anchor": false
+      },
+      "bounded": {
+        "chars": 1800,
+        "anchor": true
+      }
+    }
+  ],
+  "historical_snapshot": {
+    "learning_jobs": {
+      "completed": 12
+    },
+    "agent_runs": {
+      "cancelled": 2,
+      "success": 84,
+      "interrupted": 4
+    },
+    "turns": [
+      {
+        "kind": "advance",
+        "total": 3,
+        "successes": 3,
+        "timed": 3,
+        "p50_ms": 1073,
+        "p95_ms": 1408
+      },
+      {
+        "kind": "answer",
+        "total": 13,
+        "successes": 13,
+        "timed": 13,
+        "p50_ms": 1139,
+        "p95_ms": 2241
+      },
+      {
+        "kind": "ask",
+        "total": 38,
+        "successes": 36,
+        "timed": 36,
+        "p50_ms": 6137,
+        "p95_ms": 80824
+      },
+      {
+        "kind": "debate",
+        "total": 4,
+        "successes": 4,
+        "timed": 4,
+        "p50_ms": 5960,
+        "p95_ms": 15319
+      },
+      {
+        "kind": "end_discussion",
+        "total": 7,
+        "successes": 6,
+        "timed": 6,
+        "p50_ms": 250,
+        "p95_ms": 537
+      },
+      {
+        "kind": "explain",
+        "total": 8,
+        "successes": 7,
+        "timed": 7,
+        "p50_ms": 1265,
+        "p95_ms": 1911
+      },
+      {
+        "kind": "interactive",
+        "total": 2,
+        "successes": 1,
+        "timed": 1,
+        "p50_ms": 298,
+        "p95_ms": 298
+      },
+      {
+        "kind": "review",
+        "total": 4,
+        "successes": 4,
+        "timed": 4,
+        "p50_ms": 1483,
+        "p95_ms": 1510
+      },
+      {
+        "kind": "whiteboard",
+        "total": 11,
+        "successes": 10,
+        "timed": 10,
+        "p50_ms": 7090,
+        "p95_ms": 14295
+      }
+    ],
+    "assessments": [
+      {
+        "origin": "other_or_unknown",
+        "phase": "assisted",
+        "items": 2,
+        "submissions": 2
+      },
+      {
+        "origin": "other_or_unknown",
+        "phase": "independent",
+        "items": 9,
+        "submissions": 9
+      },
+      {
+        "origin": "other_or_unknown",
+        "phase": "practice",
+        "items": 10,
+        "submissions": 10
+      },
+      {
+        "origin": "other_or_unknown",
+        "phase": "retest",
+        "items": 2,
+        "submissions": 2
+      },
+      {
+        "origin": "other_or_unknown",
+        "phase": "transfer",
+        "items": 1,
+        "submissions": 1
+      },
+      {
+        "origin": "other_or_unknown",
+        "phase": null,
+        "items": 10,
+        "submissions": 10
+      },
+      {
+        "origin": "scripted",
+        "phase": "independent",
+        "items": 2,
+        "submissions": 2
+      },
+      {
+        "origin": "scripted",
+        "phase": "practice",
+        "items": 5,
+        "submissions": 5
+      },
+      {
+        "origin": "scripted",
+        "phase": "retest",
+        "items": 2,
+        "submissions": 2
+      },
+      {
+        "origin": "scripted",
+        "phase": "transfer",
+        "items": 2,
+        "submissions": 2
+      }
+    ],
+    "first_pairs": [
+      {
+        "origin": "other_or_unknown",
+        "phase": "retest",
+        "pairs": 2,
+        "accounts": 2,
+        "pre": 0.5,
+        "post": 1.0,
+        "delta": 0.5
+      },
+      {
+        "origin": "scripted",
+        "phase": "retest",
+        "pairs": 2,
+        "accounts": 1,
+        "pre": 0.5,
+        "post": 1.0,
+        "delta": 0.5
+      },
+      {
+        "origin": "scripted",
+        "phase": "transfer",
+        "pairs": 2,
+        "accounts": 1,
+        "pre": 0.5,
+        "post": 1.0,
+        "delta": 0.5
+      }
+    ]
+  }
+}

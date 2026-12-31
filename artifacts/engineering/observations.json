@@ -1,0 +1,757 @@
+{
+  "turns": [
+    {
+      "id": "ab331dcc-b563-4a0d-b9c9-bd1505706d96",
+      "status": "success",
+      "latency_ms": 7539,
+      "response_source": null,
+      "collaboration": null,
+      "planning": null,
+      "recalled": 1,
+      "checkpoints": [
+        "state_receptor",
+        "pedagogical_controller",
+        "agent_router",
+        "collect_tools",
+        "execute",
+        "outcome_analyzer"
+      ]
+    },
+    {
+      "id": "27ee1120-5fb5-4cfd-803d-ccfd53136b2e",
+      "status": "success",
+      "latency_ms": 14606,
+      "response_source": null,
+      "collaboration": "debate",
+      "planning": null,
+      "recalled": 1,
+      "checkpoints": [
+        "state_receptor",
+        "pedagogical_controller",
+        "agent_router",
+        "collect_tools",
+        "execute",
+        "peer_response",
+        "outcome_analyzer"
+      ]
+    },
+    {
+      "id": "db7cdeac-00ad-4be1-9b55-a01be1c2bbdb",
+      "status": "success",
+      "latency_ms": 9953,
+      "response_source": null,
+      "collaboration": null,
+      "planning": {
+        "stop": "exhausted",
+        "rounds": 1,
+        "executed": 1
+      },
+      "recalled": 1,
+      "checkpoints": [
+        "state_receptor",
+        "pedagogical_controller",
+        "agent_router",
+        "collect_tools",
+        "execute",
+        "outcome_analyzer"
+      ]
+    },
+    {
+      "id": "4ad10bcd-7cf9-4a2a-a46e-6676ea5a3b9f",
+      "status": "success",
+      "latency_ms": 41043,
+      "response_source": null,
+      "collaboration": null,
+      "planning": null,
+      "recalled": 1,
+      "checkpoints": [
+        "state_receptor",
+        "pedagogical_controller",
+        "agent_router",
+        "collect_tools",
+        "execute",
+        "outcome_analyzer"
+      ]
+    },
+    {
+      "id": "32a2d1db-9abc-4844-a40a-ca189122e9bc",
+      "status": "success",
+      "latency_ms": 7279,
+      "response_source": null,
+      "collaboration": null,
+      "planning": null,
+      "recalled": 2,
+      "checkpoints": [
+        "state_receptor",
+        "pedagogical_controller",
+        "agent_router",
+        "collect_tools",
+        "execute",
+        "outcome_analyzer"
+      ]
+    },
+    {
+      "id": "af591b62-7fa9-413d-8ba5-b271c383b5c5",
+      "status": "success",
+      "latency_ms": 14751,
+      "response_source": null,
+      "collaboration": "debate",
+      "planning": null,
+      "recalled": 2,
+      "checkpoints": [
+        "state_receptor",
+        "pedagogical_controller",
+        "agent_router",
+        "collect_tools",
+        "execute",
+        "peer_response",
+        "outcome_analyzer"
+      ]
+    },
+    {
+      "id": "33d27fd5-9e2a-412b-a698-a84e184464cf",
+      "status": "success",
+      "latency_ms": 15204,
+      "response_source": null,
+      "collaboration": "check_prediction",
+      "planning": {
+        "stop": "exhausted",
+        "rounds": 1,
+        "executed": 1
+      },
+      "recalled": 2,
+      "checkpoints": [
+        "state_receptor",
+        "pedagogical_controller",
+        "agent_router",
+        "collect_tools",
+        "execute",
+        "peer_response",
+        "outcome_analyzer"
+      ]
+    },
+    {
+      "id": "7f07b24c-10b2-4721-8d73-234c5d71f034",
+      "status": "success",
+      "latency_ms": 244,
+      "response_source": "workspace_check",
+      "collaboration": null,
+      "planning": null,
+      "recalled": 0,
+      "checkpoints": [
+        "state_receptor",
+        "pedagogical_controller",
+        "agent_router",
+        "collect_tools",
+        "execute",
+        "outcome_analyzer"
+      ]
+    }
+  ],
+  "calls": [
+    {
+      "parent_trace_id": "ab331dcc-b563-4a0d-b9c9-bd1505706d96",
+      "operation": "tool.scene.current",
+      "status": "success",
+      "latency_ms": 8,
+      "task": null,
+      "model": null,
+      "tokens": null,
+      "error": null
+    },
+    {
+      "parent_trace_id": "ab331dcc-b563-4a0d-b9c9-bd1505706d96",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 6974,
+      "task": "chat",
+      "model": "qwen4-max",
+      "tokens": "1573",
+      "error": null
+    },
+    {
+      "parent_trace_id": "27ee1120-5fb5-4cfd-803d-ccfd53136b2e",
+      "operation": "tool.scene.current",
+      "status": "success",
+      "latency_ms": 3,
+      "task": null,
+      "model": null,
+      "tokens": null,
+      "error": null
+    },
+    {
+      "parent_trace_id": "27ee1120-5fb5-4cfd-803d-ccfd53136b2e",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 6416,
+      "task": "chat",
+      "model": "qwen4-max",
+      "tokens": "1584",
+      "error": null
+    },
+    {
+      "parent_trace_id": "27ee1120-5fb5-4cfd-803d-ccfd53136b2e",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 7722,
+      "task": "chat",
+      "model": "qwen4-max",
+      "tokens": "1707",
+      "error": null
+    },
+    {
+      "parent_trace_id": "db7cdeac-00ad-4be1-9b55-a01be1c2bbdb",
+      "operation": "tool.scene.current",
+      "status": "success",
+      "latency_ms": 3,
+      "task": null,
+      "model": null,
+      "tokens": null,
+      "error": null
+    },
+    {
+      "parent_trace_id": "db7cdeac-00ad-4be1-9b55-a01be1c2bbdb",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 2867,
+      "task": "chat",
+      "model": "qwen4-max",
+      "tokens": "602",
+      "error": null
+    },
+    {
+      "parent_trace_id": "db7cdeac-00ad-4be1-9b55-a01be1c2bbdb",
+      "operation": "tool.learning.history",
+      "status": "success",
+      "latency_ms": 305,
+      "task": null,
+      "model": null,
+      "tokens": null,
+      "error": null
+    },
+    {
+      "parent_trace_id": "db7cdeac-00ad-4be1-9b55-a01be1c2bbdb",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 6510,
+      "task": "chat",
+      "model": "qwen4-max",
+      "tokens": "2017",
+      "error": null
+    },
+    {
+      "parent_trace_id": "4ad10bcd-7cf9-4a2a-a46e-6676ea5a3b9f",
+      "operation": "tool.scene.current",
+      "status": "success",
+      "latency_ms": 5,
+      "task": null,
+      "model": null,
+      "tokens": null,
+      "error": null
+    },
+    {
+      "parent_trace_id": "4ad10bcd-7cf9-4a2a-a46e-6676ea5a3b9f",
+      "operation": "provider.chat",
+      "status": "failed",
+      "latency_ms": 35006,
+      "task": "code",
+      "model": "deepseek-v4-pro",
+      "tokens": null,
+      "error": "TimeoutError"
+    },
+    {
+      "parent_trace_id": "ab331dcc-b563-4a0d-b9c9-bd1505706d96",
+      "operation": "provider.chat",
+      "status": "failed",
+      "latency_ms": 70012,
+      "task": "reflection",
+      "model": "deepseek-v4-pro",
+      "tokens": null,
+      "error": "TimeoutError"
+    },
+    {
+      "parent_trace_id": "4ad10bcd-7cf9-4a2a-a46e-6676ea5a3b9f",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 5582,
+      "task": "code",
+      "model": "qwen4-max",
+      "tokens": "2176",
+      "error": null
+    },
+    {
+      "parent_trace_id": "ab331dcc-b563-4a0d-b9c9-bd1505706d96",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 4723,
+      "task": "reflection",
+      "model": "qwen4-max",
+      "tokens": "601",
+      "error": null
+    },
+    {
+      "parent_trace_id": "27ee1120-5fb5-4cfd-803d-ccfd53136b2e",
+      "operation": "provider.chat",
+      "status": "failed",
+      "latency_ms": 70008,
+      "task": "reflection",
+      "model": "deepseek-v4-pro",
+      "tokens": null,
+      "error": "TimeoutError"
+    },
+    {
+      "parent_trace_id": "27ee1120-5fb5-4cfd-803d-ccfd53136b2e",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 3057,
+      "task": "reflection",
+      "model": "qwen4-max",
+      "tokens": "509",
+      "error": null
+    },
+    {
+      "parent_trace_id": "db7cdeac-00ad-4be1-9b55-a01be1c2bbdb",
+      "operation": "provider.chat",
+      "status": "failed",
+      "latency_ms": 70008,
+      "task": "reflection",
+      "model": "deepseek-v4-pro",
+      "tokens": null,
+      "error": "TimeoutError"
+    },
+    {
+      "parent_trace_id": "db7cdeac-00ad-4be1-9b55-a01be1c2bbdb",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 3298,
+      "task": "reflection",
+      "model": "qwen4-max",
+      "tokens": "496",
+      "error": null
+    },
+    {
+      "parent_trace_id": "4ad10bcd-7cf9-4a2a-a46e-6676ea5a3b9f",
+      "operation": "provider.chat",
+      "status": "failed",
+      "latency_ms": 70015,
+      "task": "reflection",
+      "model": "deepseek-v4-pro",
+      "tokens": null,
+      "error": "TimeoutError"
+    },
+    {
+      "parent_trace_id": "4ad10bcd-7cf9-4a2a-a46e-6676ea5a3b9f",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 7439,
+      "task": "reflection",
+      "model": "qwen4-max",
+      "tokens": "776",
+      "error": null
+    },
+    {
+      "parent_trace_id": "4ad10bcd-7cf9-4a2a-a46e-6676ea5a3b9f",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 6511,
+      "task": "reflection",
+      "model": "deepseek-v4-pro",
+      "tokens": "400",
+      "error": null
+    },
+    {
+      "parent_trace_id": "32a2d1db-9abc-4844-a40a-ca189122e9bc",
+      "operation": "tool.scene.current",
+      "status": "success",
+      "latency_ms": 3,
+      "task": null,
+      "model": null,
+      "tokens": null,
+      "error": null
+    },
+    {
+      "parent_trace_id": "32a2d1db-9abc-4844-a40a-ca189122e9bc",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 6725,
+      "task": "chat",
+      "model": "qwen4-max",
+      "tokens": "1894",
+      "error": null
+    },
+    {
+      "parent_trace_id": "af591b62-7fa9-413d-8ba5-b271c383b5c5",
+      "operation": "tool.scene.current",
+      "status": "success",
+      "latency_ms": 6,
+      "task": null,
+      "model": null,
+      "tokens": null,
+      "error": null
+    },
+    {
+      "parent_trace_id": "af591b62-7fa9-413d-8ba5-b271c383b5c5",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 7309,
+      "task": "chat",
+      "model": "qwen4-max",
+      "tokens": "1784",
+      "error": null
+    },
+    {
+      "parent_trace_id": "32a2d1db-9abc-4844-a40a-ca189122e9bc",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 4489,
+      "task": "reflection",
+      "model": "deepseek-v4-pro",
+      "tokens": "426",
+      "error": null
+    },
+    {
+      "parent_trace_id": "af591b62-7fa9-413d-8ba5-b271c383b5c5",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 6909,
+      "task": "chat",
+      "model": "qwen4-max",
+      "tokens": "1947",
+      "error": null
+    },
+    {
+      "parent_trace_id": "33d27fd5-9e2a-412b-a698-a84e184464cf",
+      "operation": "tool.scene.current",
+      "status": "success",
+      "latency_ms": 4,
+      "task": null,
+      "model": null,
+      "tokens": null,
+      "error": null
+    },
+    {
+      "parent_trace_id": "33d27fd5-9e2a-412b-a698-a84e184464cf",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 2204,
+      "task": "chat",
+      "model": "qwen4-max",
+      "tokens": "536",
+      "error": null
+    },
+    {
+      "parent_trace_id": "33d27fd5-9e2a-412b-a698-a84e184464cf",
+      "operation": "tool.learning.history",
+      "status": "success",
+      "latency_ms": 290,
+      "task": null,
+      "model": null,
+      "tokens": null,
+      "error": null
+    },
+    {
+      "parent_trace_id": "33d27fd5-9e2a-412b-a698-a84e184464cf",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 6482,
+      "task": "chat",
+      "model": "qwen4-max",
+      "tokens": "2270",
+      "error": null
+    },
+    {
+      "parent_trace_id": "af591b62-7fa9-413d-8ba5-b271c383b5c5",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 3745,
+      "task": "reflection",
+      "model": "deepseek-v4-pro",
+      "tokens": "388",
+      "error": null
+    },
+    {
+      "parent_trace_id": "33d27fd5-9e2a-412b-a698-a84e184464cf",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 5805,
+      "task": "chat",
+      "model": "qwen4-max",
+      "tokens": "2371",
+      "error": null
+    },
+    {
+      "parent_trace_id": "7f07b24c-10b2-4721-8d73-234c5d71f034",
+      "operation": "tool.scene.current",
+      "status": "success",
+      "latency_ms": 3,
+      "task": null,
+      "model": null,
+      "tokens": null,
+      "error": null
+    },
+    {
+      "parent_trace_id": "af591b62-7fa9-413d-8ba5-b271c383b5c5",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 5002,
+      "task": "reflection",
+      "model": "deepseek-v4-pro",
+      "tokens": "392",
+      "error": null
+    },
+    {
+      "parent_trace_id": "33d27fd5-9e2a-412b-a698-a84e184464cf",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 3956,
+      "task": "reflection",
+      "model": "deepseek-v4-pro",
+      "tokens": "391",
+      "error": null
+    },
+    {
+      "parent_trace_id": "33d27fd5-9e2a-412b-a698-a84e184464cf",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 2986,
+      "task": "reflection",
+      "model": "deepseek-v4-pro",
+      "tokens": "411",
+      "error": null
+    },
+    {
+      "parent_trace_id": "7f07b24c-10b2-4721-8d73-234c5d71f034",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 2042,
+      "task": "reflection",
+      "model": "deepseek-v4-pro",
+      "tokens": "414",
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "session_id": "821a6cdc-791b-42c8-a0a3-181885da6cb2",
+      "trace_id": "8f81f4f4-2111-4098-9d05-45afef9269ae",
+      "origin": "scripted",
+      "phase": "independent",
+      "score": 0.0,
+      "intervention": null,
+      "mastery_before": 0.5,
+      "mastery_after": 0.3333
+    },
+    {
+      "session_id": "821a6cdc-791b-42c8-a0a3-181885da6cb2",
+      "trace_id": "33338891-8a73-4fad-96f9-240feeff8045",
+      "origin": "scripted",
+      "phase": "practice",
+      "score": 0.0,
+      "intervention": null,
+      "mastery_before": 0.3333,
+      "mastery_after": 0.2857
+    },
+    {
+      "session_id": "821a6cdc-791b-42c8-a0a3-181885da6cb2",
+      "trace_id": "c66ac714-cc8f-4493-a490-9700cc48a1cd",
+      "origin": "scripted",
+      "phase": "practice",
+      "score": 1.0,
+      "intervention": null,
+      "mastery_before": 0.2857,
+      "mastery_after": 0.375
+    },
+    {
+      "session_id": "821a6cdc-791b-42c8-a0a3-181885da6cb2",
+      "trace_id": "ea6407ba-c7c9-4614-9888-9c969c3a3424",
+      "origin": "scripted",
+      "phase": "practice",
+      "score": 1.0,
+      "intervention": null,
+      "mastery_before": 0.375,
+      "mastery_after": 0.4444
+    },
+    {
+      "session_id": "821a6cdc-791b-42c8-a0a3-181885da6cb2",
+      "trace_id": "dd2f7f06-6e83-4971-bc79-12b2bb45b9e1",
+      "origin": "scripted",
+      "phase": "retest",
+      "score": 1.0,
+      "intervention": "4ad10bcd-7cf9-4a2a-a46e-6676ea5a3b9f",
+      "mastery_before": 0.4444,
+      "mastery_after": 0.5652
+    },
+    {
+      "session_id": "821a6cdc-791b-42c8-a0a3-181885da6cb2",
+      "trace_id": "55d04c55-fa76-4739-ac8d-0233b100108a",
+      "origin": "scripted",
+      "phase": "transfer",
+      "score": 1.0,
+      "intervention": "4ad10bcd-7cf9-4a2a-a46e-6676ea5a3b9f",
+      "mastery_before": 0.5652,
+      "mastery_after": 0.6552
+    },
+    {
+      "session_id": "e3eaee6b-5c08-423a-a848-f1c218dedf1f",
+      "trace_id": "d43f89fe-80fd-4549-983b-827e1ef06475",
+      "origin": "scripted",
+      "phase": "independent",
+      "score": 0.0,
+      "intervention": null,
+      "mastery_before": 0.6552,
+      "mastery_after": 0.5758
+    },
+    {
+      "session_id": "e3eaee6b-5c08-423a-a848-f1c218dedf1f",
+      "trace_id": "bdac4c49-1574-4cc7-8d8f-f73c1e75ea3c",
+      "origin": "scripted",
+      "phase": "practice",
+      "score": 0.0,
+      "intervention": null,
+      "mastery_before": 0.5758,
+      "mastery_after": 0.5429
+    },
+    {
+      "session_id": "e3eaee6b-5c08-423a-a848-f1c218dedf1f",
+      "trace_id": "c409eeb7-7cb6-4498-8289-20340a8e0949",
+      "origin": "scripted",
+      "phase": "practice",
+      "score": 1.0,
+      "intervention": null,
+      "mastery_before": 0.5429,
+      "mastery_after": 0.5676
+    },
+    {
+      "session_id": "e3eaee6b-5c08-423a-a848-f1c218dedf1f",
+      "trace_id": "d7482e81-9138-44e4-b10e-41450a03f499",
+      "origin": "scripted",
+      "phase": "practice",
+      "score": 1.0,
+      "intervention": null,
+      "mastery_before": 0.5676,
+      "mastery_after": 0.5897
+    },
+    {
+      "session_id": "e3eaee6b-5c08-423a-a848-f1c218dedf1f",
+      "trace_id": "16bcd1b8-c20d-4d2c-b668-c8fd8b1fbee2",
+      "origin": "scripted",
+      "phase": "retest",
+      "score": 1.0,
+      "intervention": "7f07b24c-10b2-4721-8d73-234c5d71f034",
+      "mastery_before": 0.5897,
+      "mastery_after": 0.6364
+    },
+    {
+      "session_id": "e3eaee6b-5c08-423a-a848-f1c218dedf1f",
+      "trace_id": "58a8302b-bcb6-4654-be68-6bfd67ec6572",
+      "origin": "scripted",
+      "phase": "transfer",
+      "score": 1.0,
+      "intervention": "7f07b24c-10b2-4721-8d73-234c5d71f034",
+      "mastery_before": 0.6364,
+      "mastery_after": 0.68
+    }
+  ],
+  "chapters": [
+    {
+      "order_no": 1,
+      "scenes": 9,
+      "first_scene": "22760251-5455-4717-9291-36afb6d28e89"
+    },
+    {
+      "order_no": 2,
+      "scenes": 9,
+      "first_scene": "c72e7c39-05a2-455f-846c-4ba8c35956b8"
+    }
+  ],
+  "all_model_calls": [
+    {
+      "status": "failed",
+      "task": "code",
+      "model": "deepseek-v4-pro",
+      "n": 4,
+      "minimum_ms": 35006,
+      "maximum_ms": 433553
+    },
+    {
+      "status": "failed",
+      "task": "math",
+      "model": "deepseek-v4-pro",
+      "n": 1,
+      "minimum_ms": 105031,
+      "maximum_ms": 105031
+    },
+    {
+      "status": "failed",
+      "task": "reflection",
+      "model": "deepseek-v4-pro",
+      "n": 4,
+      "minimum_ms": 70008,
+      "maximum_ms": 70015
+    },
+    {
+      "status": "success",
+      "task": "chat",
+      "model": "qwen4-max",
+      "n": 11,
+      "minimum_ms": 2204,
+      "maximum_ms": 7722
+    },
+    {
+      "status": "success",
+      "task": "code",
+      "model": "qwen4-max",
+      "n": 2,
+      "minimum_ms": 5582,
+      "maximum_ms": 29225
+    },
+    {
+      "status": "success",
+      "task": "code_narration",
+      "model": "qwen4-max",
+      "n": 1,
+      "minimum_ms": 15060,
+      "maximum_ms": 15060
+    },
+    {
+      "status": "success",
+      "task": "math",
+      "model": "qwen4-max",
+      "n": 1,
+      "minimum_ms": 26077,
+      "maximum_ms": 26077
+    },
+    {
+      "status": "success",
+      "task": "outline",
+      "model": "kimi-k3",
+      "n": 1,
+      "minimum_ms": 14262,
+      "maximum_ms": 14262
+    },
+    {
+      "status": "success",
+      "task": "reflection",
+      "model": "deepseek-v4-pro",
+      "n": 7,
+      "minimum_ms": 2042,
+      "maximum_ms": 6511
+    },
+    {
+      "status": "success",
+      "task": "reflection",
+      "model": "qwen4-max",
+      "n": 4,
+      "minimum_ms": 3057,
+      "maximum_ms": 7439
+    },
+    {
+      "status": "success",
+      "task": "slides",
+      "model": "kimi-k3",
+      "n": 3,
+      "minimum_ms": 45293,
+      "maximum_ms": 51536
+    }
+  ]
+}

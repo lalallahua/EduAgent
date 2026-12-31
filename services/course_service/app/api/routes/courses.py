@@ -12,7 +12,6 @@ from services.course_service.app.services.course_application import (
     CourseApplicationService,
 )
 
-
 router = APIRouter()
 
 service = CourseApplicationService()

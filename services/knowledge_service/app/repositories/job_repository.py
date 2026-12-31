@@ -1,4 +1,4 @@
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from uuid import UUID
 
 from sqlalchemy import select
@@ -7,7 +7,6 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from services.knowledge_service.app.models.knowledge import (
     KnowledgeJob,
 )
-
 
 ACTIVE_STATUSES = (
     "queued",
@@ -111,7 +110,7 @@ class KnowledgeJobRepository:
 
         if job.started_at is None:
             job.started_at = (
-                datetime.now(timezone.utc)
+                datetime.now(UTC)
             )
 
         await db.commit()
@@ -169,7 +168,7 @@ class KnowledgeJobRepository:
         job.error_json = None
 
         job.finished_at = (
-            datetime.now(timezone.utc)
+            datetime.now(UTC)
         )
 
         await db.commit()
@@ -202,7 +201,7 @@ class KnowledgeJobRepository:
         }
 
         job.finished_at = (
-            datetime.now(timezone.utc)
+            datetime.now(UTC)
         )
 
         await db.commit()

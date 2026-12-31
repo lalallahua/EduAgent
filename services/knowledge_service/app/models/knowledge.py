@@ -4,6 +4,7 @@ from datetime import datetime
 from pgvector.sqlalchemy import VECTOR
 from sqlalchemy import (
     BigInteger,
+    Boolean,
     DateTime,
     ForeignKey,
     Index,
@@ -11,6 +12,8 @@ from sqlalchemy import (
     String,
     Text,
     UniqueConstraint,
+)
+from sqlalchemy import (
     text as sql_text,
 )
 from sqlalchemy.dialects.postgresql import JSONB, UUID
@@ -59,9 +62,9 @@ class Asset(Base, TimestampMixin):
         nullable=False,
     )
 
-    checksum_sha256: Mapped[str] = mapped_column(
+    checksum_sha256: Mapped[str | None] = mapped_column(
         String(64),
-        nullable=False,
+        nullable=True,
         index=True,
     )
 
@@ -112,6 +115,14 @@ class Material(Base, TimestampMixin):
         nullable=False,
         index=True,
     )
+    publicly_shared: Mapped[bool] = mapped_column(Boolean, default=False, server_default=sql_text("false"))
+
+
+class MaterialGrant(Base):
+    __tablename__ = "material_grants"
+
+    material_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("materials.id", ondelete="CASCADE"), primary_key=True)
+    user_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), primary_key=True, index=True)
 
 
 class MaterialExtraction(Base, TimestampMixin):
@@ -212,9 +223,9 @@ class MaterialChunk(Base, TimestampMixin):
         nullable=False,
     )
 
-    checksum_sha256: Mapped[str] = mapped_column(
+    checksum_sha256: Mapped[str | None] = mapped_column(
         String(64),
-        nullable=False,
+        nullable=True,
     )
 
 
@@ -294,9 +305,9 @@ class EvidenceRef(Base, TimestampMixin):
         nullable=False,
     )
 
-    quote_hash: Mapped[str] = mapped_column(
+    quote_hash: Mapped[str | None] = mapped_column(
         String(64),
-        nullable=False,
+        nullable=True,
     )
 
 

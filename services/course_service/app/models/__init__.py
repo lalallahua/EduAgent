@@ -13,13 +13,13 @@ from services.course_service.app.models.trace import (
 )
 
 __all__ = [
-    "User",
+    "Chapter",
     "Course",
     "CourseVersion",
-    "Chapter",
     "Scene",
     "ScenePayload",
     "SceneRevision",
     "Trace",
     "TraceEvent",
+    "User",
 ]

@@ -1,0 +1,161 @@
+[
+  {
+    "model": "qwen4-max",
+    "cases": [
+      {
+        "case": "color",
+        "ms": 2109,
+        "status": 200,
+        "correct": true,
+        "answer": [
+          255,
+          165,
+          0
+        ],
+        "tokens": 172,
+        "cost": null
+      },
+      {
+        "case": "math",
+        "ms": 1673,
+        "status": 200,
+        "correct": true,
+        "answer": [
+          25
+        ],
+        "tokens": 130,
+        "cost": null
+      },
+      {
+        "case": "code",
+        "ms": 2563,
+        "status": 200,
+        "correct": true,
+        "answer": [
+          3,
+          7
+        ],
+        "tokens": 122,
+        "cost": null
+      },
+      {
+        "case": "units",
+        "ms": 1883,
+        "status": 200,
+        "correct": true,
+        "answer": [
+          1024,
+          1023
+        ],
+        "tokens": 136,
+        "cost": null
+      }
+    ]
+  },
+  {
+    "model": "kimi-k3",
+    "cases": [
+      {
+        "case": "color",
+        "ms": 3493,
+        "status": 200,
+        "correct": true,
+        "answer": [
+          255,
+          165,
+          0
+        ],
+        "tokens": 141,
+        "cost": null
+      },
+      {
+        "case": "math",
+        "ms": 5020,
+        "status": 200,
+        "correct": true,
+        "answer": [
+          25
+        ],
+        "tokens": 149,
+        "cost": null
+      },
+      {
+        "case": "code",
+        "ms": 2834,
+        "status": 200,
+        "correct": true,
+        "answer": [
+          3,
+          7
+        ],
+        "tokens": 160,
+        "cost": null
+      },
+      {
+        "case": "units",
+        "ms": 2326,
+        "status": 200,
+        "correct": true,
+        "answer": [
+          1024,
+          1023
+        ],
+        "tokens": 150,
+        "cost": null
+      }
+    ]
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "cases": [
+      {
+        "case": "color",
+        "ms": 1557,
+        "status": 200,
+        "correct": true,
+        "answer": [
+          255,
+          165,
+          0
+        ],
+        "tokens": 94,
+        "cost": null
+      },
+      {
+        "case": "math",
+        "ms": 1365,
+        "status": 200,
+        "correct": true,
+        "answer": [
+          25.0
+        ],
+        "tokens": 101,
+        "cost": null
+      },
+      {
+        "case": "code",
+        "ms": 1454,
+        "status": 200,
+        "correct": true,
+        "answer": [
+          3,
+          7
+        ],
+        "tokens": 86,
+        "cost": null
+      },
+      {
+        "case": "units",
+        "ms": 1385,
+        "status": 200,
+        "correct": true,
+        "answer": [
+          1024,
+          1023
+        ],
+        "tokens": 102,
+        "cost": null
+      }
+    ]
+  }
+]

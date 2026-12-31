@@ -6,7 +6,7 @@ from services.course_service.app.api.routes.content import (
 from services.course_service.app.api.routes.courses import (
     router as courses_router,
 )
-
+from services.course_service.app.api.routes.revisions import router as revisions_router
 
 app = FastAPI(
     title="EduAgent Course Service",
@@ -32,3 +32,5 @@ app.include_router(
     content_router,
     tags=["course-content"],
 )
+
+app.include_router(revisions_router, tags=["revisions"])

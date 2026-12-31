@@ -1,0 +1,25 @@
+[
+  {
+    "trigger": "two_wrong",
+    "trace": "8e9679f4-cac7-4265-8ac1-d7c960f7f202",
+    "deduplicated": true,
+    "speakers": [
+      "AI 助教"
+    ],
+    "effects": []
+  },
+  {
+    "trigger": "failed_tests",
+    "trace": "78d3eb00-f85f-4a19-b681-dc9a4ca7f3c4",
+    "deduplicated": true,
+    "speakers": [
+      "编程助教"
+    ],
+    "effects": []
+  },
+  {
+    "trigger": "wrong_prediction",
+    "trace": "f749e966-ffa5-4f62-b259-4338b48eac35",
+    "speakers": 1
+  }
+]

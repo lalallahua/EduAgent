@@ -1,0 +1,146 @@
+[
+  {
+    "question": "老师，请用原图 10、20 和重建 12、16 举例计算 MSE。",
+    "expected": "teacher",
+    "actual": "teacher",
+    "trace": "2f518222-91c2-4922-b1d6-9afcb486e152",
+    "correct": true,
+    "status": "success",
+    "elapsed_ms": 7719,
+    "first_ms": 6459,
+    "tokens": 4246,
+    "recall_count": 1,
+    "operations": [
+      "tool.scene.current",
+      "provider.chat.openmaic"
+    ],
+    "steps": [
+      "state_receptor",
+      "pedagogical_controller",
+      "agent_router",
+      "collect_tools",
+      "execute",
+      "outcome_analyzer"
+    ]
+  },
+  {
+    "question": "不直接告诉我结果，能给我一个提示怎么从 MSE 换算到 RMSE 吗？",
+    "expected": "assistant",
+    "actual": "assistant",
+    "trace": "46a49f46-4e8f-4c2a-b3c6-64613343559c",
+    "correct": true,
+    "status": "success",
+    "elapsed_ms": 3579,
+    "first_ms": 3341,
+    "tokens": 3736,
+    "recall_count": 1,
+    "operations": [
+      "tool.scene.current",
+      "provider.chat.openmaic"
+    ],
+    "steps": [
+      "state_receptor",
+      "pedagogical_controller",
+      "agent_router",
+      "collect_tools",
+      "execute",
+      "outcome_analyzer"
+    ]
+  },
+  {
+    "question": "分析型同学，请比较误差平方 4 和 16 各自贡献多少。",
+    "expected": "analysis",
+    "actual": "analysis",
+    "trace": "eab27ed2-79de-4ae5-9d81-d6df99d4fee4",
+    "correct": true,
+    "status": "success",
+    "elapsed_ms": 3454,
+    "first_ms": 3283,
+    "tokens": 3740,
+    "recall_count": 1,
+    "operations": [
+      "tool.scene.current",
+      "provider.chat.openmaic"
+    ],
+    "steps": [
+      "state_receptor",
+      "pedagogical_controller",
+      "agent_router",
+      "collect_tools",
+      "execute",
+      "outcome_analyzer"
+    ]
+  },
+  {
+    "question": "质疑型同学，请给一个误差平均为零却不能说重建完美的反例。",
+    "expected": "challenge",
+    "actual": "challenge",
+    "trace": "d9946d97-4a43-4996-8614-d6fb442f1bfe",
+    "correct": true,
+    "status": "success",
+    "elapsed_ms": 3306,
+    "first_ms": 3169,
+    "tokens": 3838,
+    "recall_count": 1,
+    "operations": [
+      "tool.scene.current",
+      "provider.chat.openmaic"
+    ],
+    "steps": [
+      "state_receptor",
+      "pedagogical_controller",
+      "agent_router",
+      "collect_tools",
+      "execute",
+      "outcome_analyzer"
+    ]
+  },
+  {
+    "question": "我把 4 加 16 之后直接开方，哪里错了？",
+    "expected": "assistant",
+    "actual": "assistant",
+    "trace": "0b485221-8e0c-4ee4-9cbe-b2241c0830ba",
+    "correct": true,
+    "status": "success",
+    "elapsed_ms": 3642,
+    "first_ms": 3513,
+    "tokens": 3952,
+    "recall_count": 1,
+    "operations": [
+      "tool.scene.current",
+      "provider.chat.openmaic"
+    ],
+    "steps": [
+      "state_receptor",
+      "pedagogical_controller",
+      "agent_router",
+      "collect_tools",
+      "execute",
+      "outcome_analyzer"
+    ]
+  },
+  {
+    "question": "为什么开平方以后就可以用原来的灰度单位解释结果？",
+    "expected": "teacher",
+    "actual": "teacher",
+    "trace": "00e08be1-6bc6-4ec0-8418-2daedf70e884",
+    "correct": true,
+    "status": "success",
+    "elapsed_ms": 3607,
+    "first_ms": 3293,
+    "tokens": 4186,
+    "recall_count": 1,
+    "operations": [
+      "tool.scene.current",
+      "provider.chat.openmaic"
+    ],
+    "steps": [
+      "state_receptor",
+      "pedagogical_controller",
+      "agent_router",
+      "collect_tools",
+      "execute",
+      "outcome_analyzer"
+    ]
+  }
+]

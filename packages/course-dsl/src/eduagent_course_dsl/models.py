@@ -7,8 +7,19 @@ from pydantic import (
     model_validator,
 )
 
-
 DSL_VERSION = "0.1"
+
+
+HexColor = Annotated[str, Field(pattern=r"^#[A-Fa-f0-9]{6}$")]
+
+
+class PptTheme(BaseModel):
+    surface: HexColor
+    ink: HexColor
+    accent: HexColor
+    background: HexColor
+    white: HexColor
+    font: str | None = Field(default=None, max_length=120, pattern=r"^[\w ,.()\-]+$")
 
 
 class CourseMetadata(BaseModel):
@@ -27,6 +38,9 @@ class CourseMetadata(BaseModel):
     )
 
     state: str
+    ppt_mode: Literal["course", "paper"] = "course"
+    ppt_title: str | None = Field(default=None, max_length=200)
+    ppt_theme: PptTheme | None = None
 
 
 class ChapterDocument(BaseModel):
@@ -58,6 +72,10 @@ class SlidePayload(BaseModel):
     )
 
     narration: str | None = None
+    narration_stale: bool = False
+    canvas_background: HexColor | None = None
+    import_warnings: list[str] = Field(default_factory=list, max_length=40)
+    evidence_ids: list[UUID] | None = None
 
     actions: list[dict] = Field(
         default_factory=list

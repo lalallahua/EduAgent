@@ -1,4 +1,3 @@
-import hashlib
 from pathlib import Path
 from uuid import UUID, uuid4
 
@@ -23,17 +22,17 @@ from services.knowledge_service.app.core.config import (
 from services.knowledge_service.app.db.session import (
     get_db,
 )
-from services.knowledge_service.app.models.knowledge import (
-    Asset,
-)
-from services.knowledge_service.app.repositories.knowledge_repository import (
-    KnowledgeRepository,
-)
 from services.knowledge_service.app.jobs.queue import (
     enqueue_material_process,
 )
+from services.knowledge_service.app.models.knowledge import (
+    Asset,
+)
 from services.knowledge_service.app.repositories.job_repository import (
     job_repository,
+)
+from services.knowledge_service.app.repositories.knowledge_repository import (
+    KnowledgeRepository,
 )
 from services.knowledge_service.app.schemas.job import (
     KnowledgeJobRead,
@@ -45,7 +44,6 @@ from services.knowledge_service.app.schemas.material import (
 from services.knowledge_service.app.services.storage import (
     object_storage,
 )
-
 
 router = APIRouter()
 
@@ -78,6 +76,7 @@ def source_type_for(
 
     mapping = {
         ".pdf": "pdf",
+        ".png": "image", ".jpeg": "image", ".jpg": "image", ".webp": "image",
         ".pptx": "pptx",
         ".docx": "docx",
         ".txt": "text",
@@ -148,10 +147,6 @@ async def upload_material(
         or "application/octet-stream"
     )
 
-    checksum = hashlib.sha256(
-        data
-    ).hexdigest()
-
     trace_id = await trace_recorder.start(
         trace_id=trace_id,
         trace_type="knowledge_pipeline",
@@ -165,8 +160,6 @@ async def upload_material(
             "mime_type": mime_type,
             "size_bytes":
                 len(data),
-            "checksum_sha256":
-                checksum,
         },
     )
 
@@ -189,7 +182,6 @@ async def upload_material(
             original_filename=filename,
             mime_type=mime_type,
             size_bytes=len(data),
-            checksum_sha256=checksum,
         )
 
         material = (

@@ -1,4 +1,3 @@
-import hashlib
 import re
 from dataclasses import dataclass
 
@@ -14,7 +13,6 @@ class ChunkData:
     section: str | None
     text: str
     token_count: int
-    checksum_sha256: str
 
 
 def normalize_text(text: str) -> str:
@@ -64,13 +62,15 @@ def chunk_units(
                 start + max_chars,
             )
 
+            if end < len(text):
+                # Prefer paragraph and sentence boundaries in the last third of this window.
+                boundary = max(text.rfind(mark, start + max(overlap_chars, max_chars * 2 // 3), end)
+                               for mark in ("\n", "。", "！", "？", ". ", "! ", "? "))
+                if boundary >= 0:
+                    end = boundary + 1
             piece = text[start:end].strip()
 
             if piece:
-                checksum = hashlib.sha256(
-                    piece.encode("utf-8")
-                ).hexdigest()
-
                 chunks.append(
                     ChunkData(
                         chunk_index=index,
@@ -82,7 +82,6 @@ def chunk_units(
                                 piece
                             )
                         ),
-                        checksum_sha256=checksum,
                     )
                 )
 

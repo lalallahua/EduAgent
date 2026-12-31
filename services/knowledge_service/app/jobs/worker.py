@@ -106,9 +106,7 @@ async def process_material_job(
 
 
 class WorkerSettings:
-    functions = [
-        process_material_job
-    ]
+    functions = (process_material_job,)
 
     redis_settings = (
         get_redis_settings()

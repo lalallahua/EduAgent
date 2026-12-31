@@ -1,0 +1,69 @@
+{
+  "8003": [
+    "/courses/{course_id}/versions/{version_id}/author"
+  ],
+  "8004": [
+    "/study/metrics"
+  ],
+  "time": "2026-12-29T18:29:58.946572+00:00",
+  "web": "web.Efy0R6",
+  "counts": {
+    "users": 17,
+    "courses": 37,
+    "course_versions": 49,
+    "learning_events": 45,
+    "study_notes": 1,
+    "classroom_sessions": 49
+  },
+  "historical_success": [
+    {
+      "operation": "generation.draft",
+      "n": 15,
+      "median_ms": 45900,
+      "p95_ms": 169895
+    },
+    {
+      "operation": "generation.outline",
+      "n": 19,
+      "median_ms": 13038,
+      "p95_ms": 47865
+    },
+    {
+      "operation": "generation.student.draft",
+      "n": 40,
+      "median_ms": 58795.5,
+      "p95_ms": 179120
+    },
+    {
+      "operation": "generation.student.outline",
+      "n": 30,
+      "median_ms": 14830,
+      "p95_ms": 24962
+    }
+  ],
+  "health": [
+    {
+      "status": "ok",
+      "service": "api-gateway"
+    },
+    {
+      "status": "ok",
+      "service": "course-service"
+    },
+    {
+      "status": "ok",
+      "service": "knowledge-service"
+    },
+    {
+      "status": "ok",
+      "service": "generation-service"
+    },
+    {
+      "status": "ok",
+      "service": "agent-service"
+    }
+  ],
+  "web_status": 200,
+  "unauthenticated_metrics": 401,
+  "unauthenticated_author": 401
+}

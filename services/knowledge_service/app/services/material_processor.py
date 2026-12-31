@@ -1,6 +1,4 @@
-import hashlib
 import json
-from pathlib import Path
 from uuid import UUID, uuid4
 
 from services.course_service.app.tracing.recorder import (
@@ -28,12 +26,11 @@ from services.knowledge_service.app.services.embeddings import (
     get_embedding_provider,
 )
 from services.knowledge_service.app.services.parsers import (
-    parse_material,
+    extract_material,
 )
 from services.knowledge_service.app.services.storage import (
     object_storage,
 )
-
 
 repository = KnowledgeRepository()
 
@@ -100,13 +97,8 @@ class MaterialProcessor:
                     )
                 )
 
-                parser_name, units = (
-                    parse_material(
-                        filename=(
-                            material.original_filename
-                        ),
-                        data=data,
-                    )
+                parser_name, units = await extract_material(
+                    material.original_filename, data, trace_id, owner_id,
                 )
 
                 if not units:
@@ -212,10 +204,6 @@ class MaterialProcessor:
                         token_count=(
                             chunk.token_count
                         ),
-                        checksum_sha256=(
-                            chunk
-                            .checksum_sha256
-                        ),
                     )
 
                     db.add(model)
@@ -295,13 +283,6 @@ class MaterialProcessor:
                                 "chunk_index":
                                     chunk.chunk_index,
                             },
-                            quote_hash=(
-                                hashlib.sha256(
-                                    chunk.text.encode(
-                                        "utf-8"
-                                    )
-                                ).hexdigest()
-                            ),
                         )
                     )
 

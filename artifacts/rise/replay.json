@@ -1,0 +1,12 @@
+{
+  "fixture": "isolated account, real classroom service",
+  "errors": [],
+  "completed": true,
+  "advanced": true,
+  "speakers": 3,
+  "board": true,
+  "audio": true,
+  "seek": "3",
+  "planner": true,
+  "saved": true
+}

@@ -1,0 +1,34 @@
+[
+  [
+    "不用给答案，能给我一点思路吗？",
+    "hint"
+  ],
+  [
+    "我还是觉得循环次数等于和，请组织正反两方讨论。",
+    "debate"
+  ],
+  [
+    "想看你在白板逐行画一下变量如何变化。",
+    "board"
+  ],
+  [
+    "别先解释，先让我猜下一次会发生什么。",
+    "predict"
+  ],
+  [
+    "Please let two classmates argue for and against avoiding an initial value.",
+    "debate"
+  ],
+  [
+    "Draw the running total for three numbers on your board.",
+    "board"
+  ],
+  [
+    "Can you nudge me towards the solution?",
+    "hint"
+  ],
+  [
+    "Let me predict the result before you explain it.",
+    "predict"
+  ]
+]

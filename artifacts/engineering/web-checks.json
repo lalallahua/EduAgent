@@ -1,0 +1,9 @@
+{
+  "platform": "Windows",
+  "node": "v24.18.0",
+  "pnpm": "10.34.5",
+  "install": "frozen-lockfile in isolated working copy",
+  "eslint_exit": 0,
+  "tsc_exit": 0,
+  "time": "2026-12-29T20:16:06.8945894+08:00"
+}

@@ -1,0 +1,322 @@
+{
+  "jobs": [
+    {
+      "status": "completed",
+      "done": 2,
+      "epoch": 3,
+      "has_temporary_snapshot": false,
+      "planned": 2
+    }
+  ],
+  "scenes": [
+    {
+      "scene_type": "pbl",
+      "count": 2
+    },
+    {
+      "scene_type": "slide",
+      "count": 8
+    },
+    {
+      "scene_type": "discussion",
+      "count": 2
+    },
+    {
+      "scene_type": "quiz",
+      "count": 6
+    }
+  ],
+  "traces": [
+    {
+      "id": "ead2854c-c98b-4436-9bf4-074e574374d2",
+      "parent_trace_id": null,
+      "operation": "generation.student.outline",
+      "status": "success",
+      "latency_ms": 14504,
+      "started_at": "2026-12-29 07:30:23.256406+00:00",
+      "chapter_mode": null,
+      "model": null,
+      "requested_model": null,
+      "error": null,
+      "tokens": null
+    },
+    {
+      "id": "301e3dab-94bd-4eb5-8d5a-895c5021b45f",
+      "parent_trace_id": "ead2854c-c98b-4436-9bf4-074e574374d2",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 14262,
+      "started_at": "2026-12-29 07:30:23.456445+00:00",
+      "chapter_mode": null,
+      "model": "kimi-k3",
+      "requested_model": "kimi-k3",
+      "error": null,
+      "tokens": "2089"
+    },
+    {
+      "id": "7d96b463-9a84-4681-a196-c0fa91d7e548",
+      "parent_trace_id": null,
+      "operation": "generation.student.draft",
+      "status": "failed",
+      "latency_ms": 480992,
+      "started_at": "2026-12-29 07:30:38.978314+00:00",
+      "chapter_mode": null,
+      "model": null,
+      "requested_model": null,
+      "error": "TypeError",
+      "tokens": null
+    },
+    {
+      "id": "9168b36b-e0fd-445f-8e37-410f195ac6c8",
+      "parent_trace_id": "7d96b463-9a84-4681-a196-c0fa91d7e548",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 45293,
+      "started_at": "2026-12-29 07:30:39.030364+00:00",
+      "chapter_mode": null,
+      "model": "kimi-k3",
+      "requested_model": "kimi-k3",
+      "error": null,
+      "tokens": "6043"
+    },
+    {
+      "id": "afb355f7-6fe6-45c0-a1c5-703be35e8fa3",
+      "parent_trace_id": "7d96b463-9a84-4681-a196-c0fa91d7e548",
+      "operation": "provider.chat",
+      "status": "failed",
+      "latency_ms": 433553,
+      "started_at": "2026-12-29 07:31:26.376448+00:00",
+      "chapter_mode": null,
+      "model": null,
+      "requested_model": "deepseek-v4-pro",
+      "error": "TypeError",
+      "tokens": null
+    },
+    {
+      "id": "d6740d98-a475-48f4-9278-acc479ae5b72",
+      "parent_trace_id": null,
+      "operation": "generation.student.draft",
+      "status": "failed",
+      "latency_ms": 108658,
+      "started_at": "2026-12-29 07:43:07.503746+00:00",
+      "chapter_mode": null,
+      "model": null,
+      "requested_model": null,
+      "error": "InterruptedError",
+      "tokens": null
+    },
+    {
+      "id": "da6d8b85-1f56-415d-972c-aefcc391a84a",
+      "parent_trace_id": "d6740d98-a475-48f4-9278-acc479ae5b72",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 51536,
+      "started_at": "2026-12-29 07:43:07.617539+00:00",
+      "chapter_mode": null,
+      "model": "kimi-k3",
+      "requested_model": "kimi-k3",
+      "error": null,
+      "tokens": "6194"
+    },
+    {
+      "id": "b481e7d7-fd4b-47ce-a6ab-b4b6d2063521",
+      "parent_trace_id": "d6740d98-a475-48f4-9278-acc479ae5b72",
+      "operation": "provider.chat",
+      "status": "failed",
+      "latency_ms": 55683,
+      "started_at": "2026-12-29 07:44:00.472657+00:00",
+      "chapter_mode": null,
+      "model": null,
+      "requested_model": "deepseek-v4-pro",
+      "error": "InterruptedError",
+      "tokens": null
+    },
+    {
+      "id": "018025f7-cf02-4dee-bd03-03bc63708dc3",
+      "parent_trace_id": null,
+      "operation": "generation.student.draft",
+      "status": "success",
+      "latency_ms": 134488,
+      "started_at": "2026-12-29 07:45:00.199997+00:00",
+      "chapter_mode": "standard",
+      "model": null,
+      "requested_model": null,
+      "error": null,
+      "tokens": null
+    },
+    {
+      "id": "e84d07f9-8ea7-41d9-839f-25c7d8fd000d",
+      "parent_trace_id": "018025f7-cf02-4dee-bd03-03bc63708dc3",
+      "operation": "provider.chat",
+      "status": "failed",
+      "latency_ms": 105020,
+      "started_at": "2026-12-29 07:45:00.240082+00:00",
+      "chapter_mode": null,
+      "model": null,
+      "requested_model": "deepseek-v4-pro",
+      "error": "TimeoutError",
+      "tokens": null
+    },
+    {
+      "id": "5b48a208-db50-4fba-aac8-31eaaed80420",
+      "parent_trace_id": "018025f7-cf02-4dee-bd03-03bc63708dc3",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 29225,
+      "started_at": "2026-12-29 07:46:45.330971+00:00",
+      "chapter_mode": null,
+      "model": "qwen4-max",
+      "requested_model": "qwen4-max",
+      "error": null,
+      "tokens": "5117"
+    },
+    {
+      "id": "dc97c8ad-abb4-4e1e-a682-7ca07f22eb32",
+      "parent_trace_id": "3c1a9c32-1032-4b36-9998-4b361ce4c2fb",
+      "operation": "media.tts",
+      "status": "success",
+      "latency_ms": 3111,
+      "started_at": "2026-12-29 07:47:15.047872+00:00",
+      "chapter_mode": null,
+      "model": null,
+      "requested_model": "qwen3.5-omni-flash",
+      "error": null,
+      "tokens": null
+    },
+    {
+      "id": "04d78e2e-7d36-481a-93c3-c8173c3b0ec6",
+      "parent_trace_id": "eecf67e1-d4f7-45e5-bcfc-ee5e75f94dd6",
+      "operation": "media.tts",
+      "status": "success",
+      "latency_ms": 4142,
+      "started_at": "2026-12-29 07:47:15.135610+00:00",
+      "chapter_mode": null,
+      "model": null,
+      "requested_model": "qwen3.5-omni-flash",
+      "error": null,
+      "tokens": null
+    },
+    {
+      "id": "3c822cd1-b8a4-465f-be70-dcb5e1059d49",
+      "parent_trace_id": "ac5db10c-6137-4e2a-9838-e73469de4983",
+      "operation": "media.tts",
+      "status": "success",
+      "latency_ms": 3008,
+      "started_at": "2026-12-29 07:47:18.440253+00:00",
+      "chapter_mode": null,
+      "model": null,
+      "requested_model": "qwen3.5-omni-flash",
+      "error": null,
+      "tokens": null
+    },
+    {
+      "id": "4e05e45c-5081-48ff-ac97-a8b3c2acf4d6",
+      "parent_trace_id": null,
+      "operation": "generation.student.draft",
+      "status": "success",
+      "latency_ms": 181521,
+      "started_at": "2026-12-29 07:47:18.866436+00:00",
+      "chapter_mode": "standard",
+      "model": null,
+      "requested_model": null,
+      "error": null,
+      "tokens": null
+    },
+    {
+      "id": "c25f5338-f84e-407b-b4ec-8df4e9bfe84c",
+      "parent_trace_id": "4e05e45c-5081-48ff-ac97-a8b3c2acf4d6",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 48650,
+      "started_at": "2026-12-29 07:47:18.927642+00:00",
+      "chapter_mode": null,
+      "model": "kimi-k3",
+      "requested_model": "kimi-k3",
+      "error": null,
+      "tokens": "6034"
+    },
+    {
+      "id": "d46ffbc0-98f1-40ee-87e6-5c875bae2c98",
+      "parent_trace_id": "4e05e45c-5081-48ff-ac97-a8b3c2acf4d6",
+      "operation": "provider.chat",
+      "status": "failed",
+      "latency_ms": 105031,
+      "started_at": "2026-12-29 07:48:09.212866+00:00",
+      "chapter_mode": null,
+      "model": null,
+      "requested_model": "deepseek-v4-pro",
+      "error": "TimeoutError",
+      "tokens": null
+    },
+    {
+      "id": "a68a5c7c-9b35-4755-9bc3-976b3e61b4a1",
+      "parent_trace_id": "4e05e45c-5081-48ff-ac97-a8b3c2acf4d6",
+      "operation": "provider.chat",
+      "status": "success",
+      "latency_ms": 26077,
+      "started_at": "2026-12-29 07:49:54.263087+00:00",
+      "chapter_mode": null,
+      "model": "qwen4-max",
+      "requested_model": "qwen4-max",
+      "error": null,
+      "tokens": "5155"
+    }
+  ],
+  "validation": [
+    {
+      "trace_id": "ead2854c-c98b-4436-9bf4-074e574374d2",
+      "event_type": "generation.validation",
+      "lab": [],
+      "chapter": null
+    },
+    {
+      "trace_id": "7d96b463-9a84-4681-a196-c0fa91d7e548",
+      "event_type": "generation.validation",
+      "lab": [
+        {
+          "project": "第一章：用 for 循环求和 · 动手实践",
+          "reference_passed": 4
+        }
+      ],
+      "chapter": null
+    },
+    {
+      "trace_id": "d6740d98-a475-48f4-9278-acc479ae5b72",
+      "event_type": "generation.validation",
+      "lab": [
+        {
+          "project": "第一章：用 for 循环求和 · 动手实践",
+          "reference_passed": 4
+        }
+      ],
+      "chapter": null
+    },
+    {
+      "trace_id": "018025f7-cf02-4dee-bd03-03bc63708dc3",
+      "event_type": "generation.resume",
+      "lab": null,
+      "chapter": 1
+    },
+    {
+      "trace_id": "4e05e45c-5081-48ff-ac97-a8b3c2acf4d6",
+      "event_type": "generation.validation",
+      "lab": [
+        {
+          "project": "第二章：用 reduce 求和 · 动手实践",
+          "reference_passed": 4
+        }
+      ],
+      "chapter": null
+    }
+  ],
+  "memory": [
+    {
+      "kind": "preference",
+      "count": 1
+    },
+    {
+      "kind": "progress",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "origin": "synthetic",
+  "encoding": "cl100k_base",
+  "messages": 80,
+  "raw_tokens": 4532,
+  "short_scene": {
+    "budget_chars": 1774,
+    "tokens_with_digest": 731,
+    "old_error": true,
+    "recent_request": true,
+    "digest_entries": 4
+  },
+  "long_scene": {
+    "budget_chars": 720,
+    "tokens_with_digest": 731,
+    "old_error": true,
+    "recent_request": true,
+    "digest_entries": 4
+  }
+}

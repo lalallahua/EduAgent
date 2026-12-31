@@ -1,0 +1,17 @@
+{
+  "fixture": "isolated account, real classroom service",
+  "errors": [
+    "/classrooms/f431894c-0cd0-40e8-9732-e7509fa006f9/lectures/f1a3d5dd-6851-4ed3-9f24-a4eac00052c1/prepare?locale=zh-CN 502",
+    "/classrooms/f431894c-0cd0-40e8-9732-e7509fa006f9/speech/5 500"
+  ],
+  "calls": [
+    "whiteboard"
+  ],
+  "reflow": 1,
+  "graphic": 1,
+  "highlight": [
+    "3.9115%"
+  ],
+  "completed": true,
+  "advanced": false
+}

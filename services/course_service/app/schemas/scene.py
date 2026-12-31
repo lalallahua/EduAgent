@@ -1,8 +1,6 @@
 from typing import Annotated, Literal
 from uuid import UUID
 
-from pydantic import BaseModel, Field
-
 from eduagent_course_dsl import (
     DiscussionPayload,
     InteractivePayload,
@@ -10,6 +8,7 @@ from eduagent_course_dsl import (
     QuizPayload,
     SlidePayload,
 )
+from pydantic import BaseModel, Field
 
 
 class BaseSceneCreate(BaseModel):

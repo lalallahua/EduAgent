@@ -10,8 +10,16 @@ from services.course_service.app.db.base import Base
 
 # Important:
 # Import ORM models so that they are registered in Base.metadata
-import services.course_service.app.models  # noqa: F401
+import services.course_service.app.models
+import services.course_service.app.models.account
 import services.knowledge_service.app.models
+import services.agent_service.app.models
+import services.export_service.app.models
+import services.harness_runtime.app.evaluation_models
+import services.harness_runtime.app.models
+import services.generation_service.app.models
+import services.learner_service.app.models  # noqa: F401
+from persistence.migrations.sql_tables import register_sql_tables
 
 config = context.config
 
@@ -29,6 +37,7 @@ if config.config_file_name is not None:
 
 
 target_metadata = Base.metadata
+register_sql_tables(target_metadata)
 
 
 def run_migrations_offline() -> None:

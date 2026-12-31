@@ -1,0 +1,2456 @@
+{
+  "summary": [
+    {
+      "model": "kimi-k3",
+      "condition": "numeric",
+      "repeats": 3,
+      "samples": 12,
+      "accuracy": 1.0,
+      "sd": 0.0,
+      "failures": 0,
+      "batch_ms": 3225
+    },
+    {
+      "model": "qwen4-max",
+      "condition": "numeric",
+      "repeats": 3,
+      "samples": 12,
+      "accuracy": 1.0,
+      "sd": 0.0,
+      "failures": 0,
+      "batch_ms": 2880
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "condition": "numeric",
+      "repeats": 3,
+      "samples": 12,
+      "accuracy": 0.9722,
+      "sd": 0.0393,
+      "failures": 0,
+      "batch_ms": 1842
+    },
+    {
+      "model": "kimi-k3",
+      "condition": "grounded",
+      "repeats": 3,
+      "samples": 4,
+      "accuracy": 0.5,
+      "sd": 0.3536,
+      "failures": 0,
+      "batch_ms": 10796
+    },
+    {
+      "model": "qwen4-max",
+      "condition": "grounded",
+      "repeats": 3,
+      "samples": 4,
+      "accuracy": 0.6667,
+      "sd": 0.1179,
+      "failures": 0,
+      "batch_ms": 2513
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "condition": "grounded",
+      "repeats": 3,
+      "samples": 4,
+      "accuracy": 0.3333,
+      "sd": 0.2357,
+      "failures": 0,
+      "batch_ms": 1375
+    },
+    {
+      "model": "kimi-k3",
+      "condition": "without_context",
+      "repeats": 3,
+      "samples": 4,
+      "accuracy": 0.0,
+      "sd": 0.0,
+      "failures": 0,
+      "batch_ms": 3409
+    },
+    {
+      "model": "qwen4-max",
+      "condition": "without_context",
+      "repeats": 3,
+      "samples": 4,
+      "accuracy": 0.0,
+      "sd": 0.0,
+      "failures": 0,
+      "batch_ms": 2214
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "condition": "without_context",
+      "repeats": 3,
+      "samples": 4,
+      "accuracy": 0.0,
+      "sd": 0.0,
+      "failures": 0,
+      "batch_ms": 1441
+    }
+  ],
+  "runs": [
+    {
+      "model": "kimi-k3",
+      "repeat": 1,
+      "condition": "numeric",
+      "status": 200,
+      "batch_ms": 3358,
+      "tokens": 462,
+      "cost": null,
+      "cases": [
+        {
+          "key": "pool",
+          "expected": [
+            9
+          ],
+          "actual": [
+            9
+          ],
+          "correct": true
+        },
+        {
+          "key": "units",
+          "expected": [
+            1024,
+            1023
+          ],
+          "actual": [
+            1024,
+            1023
+          ],
+          "correct": true
+        },
+        {
+          "key": "color",
+          "expected": [
+            255,
+            165,
+            0
+          ],
+          "actual": [
+            255,
+            165,
+            0
+          ],
+          "correct": true
+        },
+        {
+          "key": "code",
+          "expected": [
+            3,
+            7
+          ],
+          "actual": [
+            3,
+            7
+          ],
+          "correct": true
+        },
+        {
+          "key": "channel",
+          "expected": [
+            37,
+            255,
+            71
+          ],
+          "actual": [
+            37,
+            255,
+            71
+          ],
+          "correct": true
+        },
+        {
+          "key": "math",
+          "expected": [
+            25
+          ],
+          "actual": [
+            25
+          ],
+          "correct": true
+        },
+        {
+          "key": "index",
+          "expected": [
+            6,
+            3,
+            0
+          ],
+          "actual": [
+            6,
+            3,
+            0
+          ],
+          "correct": true
+        },
+        {
+          "key": "batch",
+          "expected": [
+            7,
+            5
+          ],
+          "actual": [
+            7,
+            5
+          ],
+          "correct": true
+        },
+        {
+          "key": "bits",
+          "expected": [
+            4096
+          ],
+          "actual": [
+            4096
+          ],
+          "correct": true
+        },
+        {
+          "key": "weight",
+          "expected": [
+            36
+          ],
+          "actual": [
+            36
+          ],
+          "correct": true
+        },
+        {
+          "key": "gray",
+          "expected": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "actual": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "correct": true
+        },
+        {
+          "key": "ppi",
+          "expected": [
+            120
+          ],
+          "actual": [
+            120
+          ],
+          "correct": true
+        }
+      ]
+    },
+    {
+      "model": "qwen4-max",
+      "repeat": 1,
+      "condition": "numeric",
+      "status": 200,
+      "batch_ms": 3125,
+      "tokens": 597,
+      "cost": null,
+      "cases": [
+        {
+          "key": "pool",
+          "expected": [
+            9
+          ],
+          "actual": [
+            9
+          ],
+          "correct": true
+        },
+        {
+          "key": "units",
+          "expected": [
+            1024,
+            1023
+          ],
+          "actual": [
+            1024,
+            1023
+          ],
+          "correct": true
+        },
+        {
+          "key": "color",
+          "expected": [
+            255,
+            165,
+            0
+          ],
+          "actual": [
+            255,
+            165,
+            0
+          ],
+          "correct": true
+        },
+        {
+          "key": "code",
+          "expected": [
+            3,
+            7
+          ],
+          "actual": [
+            3,
+            7
+          ],
+          "correct": true
+        },
+        {
+          "key": "channel",
+          "expected": [
+            37,
+            255,
+            71
+          ],
+          "actual": [
+            37,
+            255,
+            71
+          ],
+          "correct": true
+        },
+        {
+          "key": "math",
+          "expected": [
+            25
+          ],
+          "actual": [
+            25
+          ],
+          "correct": true
+        },
+        {
+          "key": "index",
+          "expected": [
+            6,
+            3,
+            0
+          ],
+          "actual": [
+            6,
+            3,
+            0
+          ],
+          "correct": true
+        },
+        {
+          "key": "batch",
+          "expected": [
+            7,
+            5
+          ],
+          "actual": [
+            7,
+            5
+          ],
+          "correct": true
+        },
+        {
+          "key": "bits",
+          "expected": [
+            4096
+          ],
+          "actual": [
+            4096
+          ],
+          "correct": true
+        },
+        {
+          "key": "weight",
+          "expected": [
+            36
+          ],
+          "actual": [
+            36
+          ],
+          "correct": true
+        },
+        {
+          "key": "gray",
+          "expected": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "actual": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "correct": true
+        },
+        {
+          "key": "ppi",
+          "expected": [
+            120
+          ],
+          "actual": [
+            120
+          ],
+          "correct": true
+        }
+      ]
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "repeat": 1,
+      "condition": "numeric",
+      "status": 200,
+      "batch_ms": 1919,
+      "tokens": 469,
+      "cost": null,
+      "cases": [
+        {
+          "key": "pool",
+          "expected": [
+            9
+          ],
+          "actual": [
+            9
+          ],
+          "correct": true
+        },
+        {
+          "key": "units",
+          "expected": [
+            1024,
+            1023
+          ],
+          "actual": [
+            1024,
+            1023
+          ],
+          "correct": true
+        },
+        {
+          "key": "color",
+          "expected": [
+            255,
+            165,
+            0
+          ],
+          "actual": [
+            255,
+            165,
+            0
+          ],
+          "correct": true
+        },
+        {
+          "key": "code",
+          "expected": [
+            3,
+            7
+          ],
+          "actual": [
+            3,
+            7
+          ],
+          "correct": true
+        },
+        {
+          "key": "channel",
+          "expected": [
+            37,
+            255,
+            71
+          ],
+          "actual": [
+            37,
+            255,
+            71
+          ],
+          "correct": true
+        },
+        {
+          "key": "math",
+          "expected": [
+            25
+          ],
+          "actual": [
+            25
+          ],
+          "correct": true
+        },
+        {
+          "key": "index",
+          "expected": [
+            6,
+            3,
+            0
+          ],
+          "actual": [
+            6,
+            3,
+            0
+          ],
+          "correct": true
+        },
+        {
+          "key": "batch",
+          "expected": [
+            7,
+            5
+          ],
+          "actual": [
+            7,
+            5
+          ],
+          "correct": true
+        },
+        {
+          "key": "bits",
+          "expected": [
+            4096
+          ],
+          "actual": [
+            4096
+          ],
+          "correct": true
+        },
+        {
+          "key": "weight",
+          "expected": [
+            36
+          ],
+          "actual": [
+            36
+          ],
+          "correct": true
+        },
+        {
+          "key": "gray",
+          "expected": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "actual": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "correct": true
+        },
+        {
+          "key": "ppi",
+          "expected": [
+            120
+          ],
+          "actual": [
+            120
+          ],
+          "correct": true
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3",
+      "repeat": 1,
+      "condition": "grounded",
+      "status": 200,
+      "batch_ms": 27793,
+      "tokens": 297,
+      "cost": null,
+      "cases": [
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": [
+            100,
+            150
+          ],
+          "correct": false
+        },
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": [
+            117,
+            96
+          ],
+          "correct": true
+        },
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": [
+            40,
+            60,
+            90
+          ],
+          "correct": true
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": [
+            128
+          ],
+          "correct": true
+        }
+      ]
+    },
+    {
+      "model": "qwen4-max",
+      "repeat": 1,
+      "condition": "grounded",
+      "status": 200,
+      "batch_ms": 2731,
+      "tokens": 411,
+      "cost": null,
+      "cases": [
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": [
+            100,
+            112.5
+          ],
+          "correct": false
+        },
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": [
+            117,
+            96
+          ],
+          "correct": true
+        },
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": [
+            40,
+            60,
+            90
+          ],
+          "correct": true
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": [
+            128
+          ],
+          "correct": true
+        }
+      ]
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "repeat": 1,
+      "condition": "grounded",
+      "status": 200,
+      "batch_ms": 1474,
+      "tokens": 280,
+      "cost": null,
+      "cases": [
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": [
+            112,
+            91
+          ],
+          "correct": false
+        },
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": [
+            117,
+            96
+          ],
+          "correct": true
+        },
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": [
+            40,
+            60,
+            90
+          ],
+          "correct": true
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": [
+            130
+          ],
+          "correct": false
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3",
+      "repeat": 1,
+      "condition": "without_context",
+      "status": 200,
+      "batch_ms": 4421,
+      "tokens": 192,
+      "cost": null,
+      "cases": [
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": [],
+          "correct": false
+        },
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": [],
+          "correct": false
+        },
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": [],
+          "correct": false
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": [],
+          "correct": false
+        }
+      ]
+    },
+    {
+      "model": "qwen4-max",
+      "repeat": 1,
+      "condition": "without_context",
+      "status": 200,
+      "batch_ms": 2286,
+      "tokens": 277,
+      "cost": null,
+      "cases": [
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": [],
+          "correct": false
+        },
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": [],
+          "correct": false
+        },
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": [],
+          "correct": false
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": [],
+          "correct": false
+        }
+      ]
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "repeat": 1,
+      "condition": "without_context",
+      "status": 200,
+      "batch_ms": 1487,
+      "tokens": 177,
+      "cost": null,
+      "cases": [
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": [
+            1,
+            1
+          ],
+          "correct": false
+        },
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": [
+            30,
+            42
+          ],
+          "correct": false
+        },
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": [
+            1,
+            2,
+            1
+          ],
+          "correct": false
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": [
+            42
+          ],
+          "correct": false
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3",
+      "repeat": 2,
+      "condition": "without_context",
+      "status": 200,
+      "batch_ms": 1786,
+      "tokens": 186,
+      "cost": null,
+      "cases": [
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": null,
+          "correct": false
+        },
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": null,
+          "correct": false
+        },
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": null,
+          "correct": false
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "model": "qwen4-max",
+      "repeat": 2,
+      "condition": "without_context",
+      "status": 200,
+      "batch_ms": 2350,
+      "tokens": 283,
+      "cost": null,
+      "cases": [
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": [],
+          "correct": false
+        },
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": [],
+          "correct": false
+        },
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": [],
+          "correct": false
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": [],
+          "correct": false
+        }
+      ]
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "repeat": 2,
+      "condition": "without_context",
+      "status": 200,
+      "batch_ms": 1425,
+      "tokens": 177,
+      "cost": null,
+      "cases": [
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": [
+            45,
+            90,
+            120
+          ],
+          "correct": false
+        },
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": [
+            30,
+            45
+          ],
+          "correct": false
+        },
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": [
+            30,
+            60
+          ],
+          "correct": false
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": [
+            6
+          ],
+          "correct": false
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3",
+      "repeat": 2,
+      "condition": "grounded",
+      "status": 200,
+      "batch_ms": 2686,
+      "tokens": 298,
+      "cost": null,
+      "cases": [
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": [
+            40,
+            60,
+            90
+          ],
+          "correct": true
+        },
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": [
+            100,
+            150
+          ],
+          "correct": false
+        },
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": [
+            117,
+            96
+          ],
+          "correct": true
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": [
+            128
+          ],
+          "correct": true
+        }
+      ]
+    },
+    {
+      "model": "qwen4-max",
+      "repeat": 2,
+      "condition": "grounded",
+      "status": 200,
+      "batch_ms": 2563,
+      "tokens": 409,
+      "cost": null,
+      "cases": [
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": [
+            40,
+            60,
+            90
+          ],
+          "correct": true
+        },
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": [
+            150,
+            125
+          ],
+          "correct": false
+        },
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": [
+            117,
+            96
+          ],
+          "correct": true
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": [
+            128
+          ],
+          "correct": true
+        }
+      ]
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "repeat": 2,
+      "condition": "grounded",
+      "status": 200,
+      "batch_ms": 1238,
+      "tokens": 268,
+      "cost": null,
+      "cases": [
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": [
+            40,
+            60,
+            90
+          ],
+          "correct": true
+        },
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": [
+            100,
+            105
+          ],
+          "correct": false
+        },
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": [
+            117,
+            96
+          ],
+          "correct": true
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": [
+            132
+          ],
+          "correct": false
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3",
+      "repeat": 2,
+      "condition": "numeric",
+      "status": 200,
+      "batch_ms": 2961,
+      "tokens": 462,
+      "cost": null,
+      "cases": [
+        {
+          "key": "code",
+          "expected": [
+            3,
+            7
+          ],
+          "actual": [
+            3,
+            7
+          ],
+          "correct": true
+        },
+        {
+          "key": "batch",
+          "expected": [
+            7,
+            5
+          ],
+          "actual": [
+            7,
+            5
+          ],
+          "correct": true
+        },
+        {
+          "key": "index",
+          "expected": [
+            6,
+            3,
+            0
+          ],
+          "actual": [
+            6,
+            3,
+            0
+          ],
+          "correct": true
+        },
+        {
+          "key": "channel",
+          "expected": [
+            37,
+            255,
+            71
+          ],
+          "actual": [
+            37,
+            255,
+            71
+          ],
+          "correct": true
+        },
+        {
+          "key": "units",
+          "expected": [
+            1024,
+            1023
+          ],
+          "actual": [
+            1024,
+            1023
+          ],
+          "correct": true
+        },
+        {
+          "key": "color",
+          "expected": [
+            255,
+            165,
+            0
+          ],
+          "actual": [
+            255,
+            165,
+            0
+          ],
+          "correct": true
+        },
+        {
+          "key": "math",
+          "expected": [
+            25
+          ],
+          "actual": [
+            25
+          ],
+          "correct": true
+        },
+        {
+          "key": "weight",
+          "expected": [
+            36
+          ],
+          "actual": [
+            36
+          ],
+          "correct": true
+        },
+        {
+          "key": "ppi",
+          "expected": [
+            120
+          ],
+          "actual": [
+            120
+          ],
+          "correct": true
+        },
+        {
+          "key": "gray",
+          "expected": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "actual": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "correct": true
+        },
+        {
+          "key": "pool",
+          "expected": [
+            9
+          ],
+          "actual": [
+            9
+          ],
+          "correct": true
+        },
+        {
+          "key": "bits",
+          "expected": [
+            4096
+          ],
+          "actual": [
+            4096
+          ],
+          "correct": true
+        }
+      ]
+    },
+    {
+      "model": "qwen4-max",
+      "repeat": 2,
+      "condition": "numeric",
+      "status": 200,
+      "batch_ms": 2776,
+      "tokens": 597,
+      "cost": null,
+      "cases": [
+        {
+          "key": "code",
+          "expected": [
+            3,
+            7
+          ],
+          "actual": [
+            3,
+            7
+          ],
+          "correct": true
+        },
+        {
+          "key": "batch",
+          "expected": [
+            7,
+            5
+          ],
+          "actual": [
+            7,
+            5
+          ],
+          "correct": true
+        },
+        {
+          "key": "index",
+          "expected": [
+            6,
+            3,
+            0
+          ],
+          "actual": [
+            6,
+            3,
+            0
+          ],
+          "correct": true
+        },
+        {
+          "key": "channel",
+          "expected": [
+            37,
+            255,
+            71
+          ],
+          "actual": [
+            37,
+            255,
+            71
+          ],
+          "correct": true
+        },
+        {
+          "key": "units",
+          "expected": [
+            1024,
+            1023
+          ],
+          "actual": [
+            1024,
+            1023
+          ],
+          "correct": true
+        },
+        {
+          "key": "color",
+          "expected": [
+            255,
+            165,
+            0
+          ],
+          "actual": [
+            255,
+            165,
+            0
+          ],
+          "correct": true
+        },
+        {
+          "key": "math",
+          "expected": [
+            25
+          ],
+          "actual": [
+            25
+          ],
+          "correct": true
+        },
+        {
+          "key": "weight",
+          "expected": [
+            36
+          ],
+          "actual": [
+            36
+          ],
+          "correct": true
+        },
+        {
+          "key": "ppi",
+          "expected": [
+            120
+          ],
+          "actual": [
+            120
+          ],
+          "correct": true
+        },
+        {
+          "key": "gray",
+          "expected": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "actual": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "correct": true
+        },
+        {
+          "key": "pool",
+          "expected": [
+            9
+          ],
+          "actual": [
+            9
+          ],
+          "correct": true
+        },
+        {
+          "key": "bits",
+          "expected": [
+            4096
+          ],
+          "actual": [
+            4096
+          ],
+          "correct": true
+        }
+      ]
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "repeat": 2,
+      "condition": "numeric",
+      "status": 200,
+      "batch_ms": 1945,
+      "tokens": 475,
+      "cost": null,
+      "cases": [
+        {
+          "key": "code",
+          "expected": [
+            3,
+            7
+          ],
+          "actual": [
+            5,
+            7
+          ],
+          "correct": false
+        },
+        {
+          "key": "batch",
+          "expected": [
+            7,
+            5
+          ],
+          "actual": [
+            7,
+            5
+          ],
+          "correct": true
+        },
+        {
+          "key": "index",
+          "expected": [
+            6,
+            3,
+            0
+          ],
+          "actual": [
+            6,
+            3,
+            0
+          ],
+          "correct": true
+        },
+        {
+          "key": "channel",
+          "expected": [
+            37,
+            255,
+            71
+          ],
+          "actual": [
+            37,
+            255,
+            71
+          ],
+          "correct": true
+        },
+        {
+          "key": "units",
+          "expected": [
+            1024,
+            1023
+          ],
+          "actual": [
+            1024,
+            1023
+          ],
+          "correct": true
+        },
+        {
+          "key": "color",
+          "expected": [
+            255,
+            165,
+            0
+          ],
+          "actual": [
+            255,
+            165,
+            0
+          ],
+          "correct": true
+        },
+        {
+          "key": "math",
+          "expected": [
+            25
+          ],
+          "actual": [
+            25.0
+          ],
+          "correct": true
+        },
+        {
+          "key": "weight",
+          "expected": [
+            36
+          ],
+          "actual": [
+            36.0
+          ],
+          "correct": true
+        },
+        {
+          "key": "ppi",
+          "expected": [
+            120
+          ],
+          "actual": [
+            120.0
+          ],
+          "correct": true
+        },
+        {
+          "key": "gray",
+          "expected": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "actual": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "correct": true
+        },
+        {
+          "key": "pool",
+          "expected": [
+            9
+          ],
+          "actual": [
+            9
+          ],
+          "correct": true
+        },
+        {
+          "key": "bits",
+          "expected": [
+            4096
+          ],
+          "actual": [
+            4096
+          ],
+          "correct": true
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3",
+      "repeat": 3,
+      "condition": "numeric",
+      "status": 200,
+      "batch_ms": 3357,
+      "tokens": 462,
+      "cost": null,
+      "cases": [
+        {
+          "key": "pool",
+          "expected": [
+            9
+          ],
+          "actual": [
+            9
+          ],
+          "correct": true
+        },
+        {
+          "key": "code",
+          "expected": [
+            3,
+            7
+          ],
+          "actual": [
+            3,
+            7
+          ],
+          "correct": true
+        },
+        {
+          "key": "index",
+          "expected": [
+            6,
+            3,
+            0
+          ],
+          "actual": [
+            6,
+            3,
+            0
+          ],
+          "correct": true
+        },
+        {
+          "key": "bits",
+          "expected": [
+            4096
+          ],
+          "actual": [
+            4096
+          ],
+          "correct": true
+        },
+        {
+          "key": "batch",
+          "expected": [
+            7,
+            5
+          ],
+          "actual": [
+            7,
+            5
+          ],
+          "correct": true
+        },
+        {
+          "key": "ppi",
+          "expected": [
+            120
+          ],
+          "actual": [
+            120
+          ],
+          "correct": true
+        },
+        {
+          "key": "weight",
+          "expected": [
+            36
+          ],
+          "actual": [
+            36
+          ],
+          "correct": true
+        },
+        {
+          "key": "channel",
+          "expected": [
+            37,
+            255,
+            71
+          ],
+          "actual": [
+            37,
+            255,
+            71
+          ],
+          "correct": true
+        },
+        {
+          "key": "math",
+          "expected": [
+            25
+          ],
+          "actual": [
+            25
+          ],
+          "correct": true
+        },
+        {
+          "key": "gray",
+          "expected": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "actual": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "correct": true
+        },
+        {
+          "key": "units",
+          "expected": [
+            1024,
+            1023
+          ],
+          "actual": [
+            1024,
+            1023
+          ],
+          "correct": true
+        },
+        {
+          "key": "color",
+          "expected": [
+            255,
+            165,
+            0
+          ],
+          "actual": [
+            255,
+            165,
+            0
+          ],
+          "correct": true
+        }
+      ]
+    },
+    {
+      "model": "qwen4-max",
+      "repeat": 3,
+      "condition": "numeric",
+      "status": 200,
+      "batch_ms": 2740,
+      "tokens": 597,
+      "cost": null,
+      "cases": [
+        {
+          "key": "pool",
+          "expected": [
+            9
+          ],
+          "actual": [
+            9
+          ],
+          "correct": true
+        },
+        {
+          "key": "code",
+          "expected": [
+            3,
+            7
+          ],
+          "actual": [
+            3,
+            7
+          ],
+          "correct": true
+        },
+        {
+          "key": "index",
+          "expected": [
+            6,
+            3,
+            0
+          ],
+          "actual": [
+            6,
+            3,
+            0
+          ],
+          "correct": true
+        },
+        {
+          "key": "bits",
+          "expected": [
+            4096
+          ],
+          "actual": [
+            4096
+          ],
+          "correct": true
+        },
+        {
+          "key": "batch",
+          "expected": [
+            7,
+            5
+          ],
+          "actual": [
+            7,
+            5
+          ],
+          "correct": true
+        },
+        {
+          "key": "ppi",
+          "expected": [
+            120
+          ],
+          "actual": [
+            120
+          ],
+          "correct": true
+        },
+        {
+          "key": "weight",
+          "expected": [
+            36
+          ],
+          "actual": [
+            36
+          ],
+          "correct": true
+        },
+        {
+          "key": "channel",
+          "expected": [
+            37,
+            255,
+            71
+          ],
+          "actual": [
+            37,
+            255,
+            71
+          ],
+          "correct": true
+        },
+        {
+          "key": "math",
+          "expected": [
+            25
+          ],
+          "actual": [
+            25
+          ],
+          "correct": true
+        },
+        {
+          "key": "gray",
+          "expected": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "actual": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "correct": true
+        },
+        {
+          "key": "units",
+          "expected": [
+            1024,
+            1023
+          ],
+          "actual": [
+            1024,
+            1023
+          ],
+          "correct": true
+        },
+        {
+          "key": "color",
+          "expected": [
+            255,
+            165,
+            0
+          ],
+          "actual": [
+            255,
+            165,
+            0
+          ],
+          "correct": true
+        }
+      ]
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "repeat": 3,
+      "condition": "numeric",
+      "status": 200,
+      "batch_ms": 1661,
+      "tokens": 469,
+      "cost": null,
+      "cases": [
+        {
+          "key": "pool",
+          "expected": [
+            9
+          ],
+          "actual": [
+            9
+          ],
+          "correct": true
+        },
+        {
+          "key": "code",
+          "expected": [
+            3,
+            7
+          ],
+          "actual": [
+            3,
+            7
+          ],
+          "correct": true
+        },
+        {
+          "key": "index",
+          "expected": [
+            6,
+            3,
+            0
+          ],
+          "actual": [
+            6,
+            3,
+            0
+          ],
+          "correct": true
+        },
+        {
+          "key": "bits",
+          "expected": [
+            4096
+          ],
+          "actual": [
+            4096
+          ],
+          "correct": true
+        },
+        {
+          "key": "batch",
+          "expected": [
+            7,
+            5
+          ],
+          "actual": [
+            7,
+            5
+          ],
+          "correct": true
+        },
+        {
+          "key": "ppi",
+          "expected": [
+            120
+          ],
+          "actual": [
+            120
+          ],
+          "correct": true
+        },
+        {
+          "key": "weight",
+          "expected": [
+            36
+          ],
+          "actual": [
+            36
+          ],
+          "correct": true
+        },
+        {
+          "key": "channel",
+          "expected": [
+            37,
+            255,
+            71
+          ],
+          "actual": [
+            37,
+            255,
+            71
+          ],
+          "correct": true
+        },
+        {
+          "key": "math",
+          "expected": [
+            25
+          ],
+          "actual": [
+            25
+          ],
+          "correct": true
+        },
+        {
+          "key": "gray",
+          "expected": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "actual": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "correct": true
+        },
+        {
+          "key": "units",
+          "expected": [
+            1024,
+            1023
+          ],
+          "actual": [
+            1024,
+            1023
+          ],
+          "correct": true
+        },
+        {
+          "key": "color",
+          "expected": [
+            255,
+            165,
+            0
+          ],
+          "actual": [
+            255,
+            165,
+            0
+          ],
+          "correct": true
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3",
+      "repeat": 3,
+      "condition": "grounded",
+      "status": 200,
+      "batch_ms": 1910,
+      "tokens": 277,
+      "cost": null,
+      "cases": [
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": null,
+          "correct": false
+        },
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": null,
+          "correct": false
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": null,
+          "correct": false
+        },
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "model": "qwen4-max",
+      "repeat": 3,
+      "condition": "grounded",
+      "status": 200,
+      "batch_ms": 2246,
+      "tokens": 407,
+      "cost": null,
+      "cases": [
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": [
+            117,
+            96
+          ],
+          "correct": true
+        },
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": [
+            30,
+            60,
+            100
+          ],
+          "correct": false
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": [
+            128
+          ],
+          "correct": true
+        },
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": [
+            2,
+            150
+          ],
+          "correct": false
+        }
+      ]
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "repeat": 3,
+      "condition": "grounded",
+      "status": 200,
+      "batch_ms": 1413,
+      "tokens": 260,
+      "cost": null,
+      "cases": [
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": null,
+          "correct": false
+        },
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": null,
+          "correct": false
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": null,
+          "correct": false
+        },
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3",
+      "repeat": 3,
+      "condition": "without_context",
+      "status": 200,
+      "batch_ms": 4020,
+      "tokens": 184,
+      "cost": null,
+      "cases": [
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": null,
+          "correct": false
+        },
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": null,
+          "correct": false
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": null,
+          "correct": false
+        },
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "model": "qwen4-max",
+      "repeat": 3,
+      "condition": "without_context",
+      "status": 200,
+      "batch_ms": 2006,
+      "tokens": 224,
+      "cost": null,
+      "cases": [
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": [],
+          "correct": false
+        },
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": [],
+          "correct": false
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": [],
+          "correct": false
+        },
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": [],
+          "correct": false
+        }
+      ]
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "repeat": 3,
+      "condition": "without_context",
+      "status": 200,
+      "batch_ms": 1412,
+      "tokens": 164,
+      "cost": null,
+      "cases": [
+        {
+          "key": "rule",
+          "expected": [
+            117,
+            96
+          ],
+          "actual": [
+            74
+          ],
+          "correct": false
+        },
+        {
+          "key": "order",
+          "expected": [
+            40,
+            60,
+            90
+          ],
+          "actual": [
+            9,
+            18,
+            27
+          ],
+          "correct": false
+        },
+        {
+          "key": "offset",
+          "expected": [
+            128
+          ],
+          "actual": [
+            47
+          ],
+          "correct": false
+        },
+        {
+          "key": "ties",
+          "expected": [
+            100,
+            125
+          ],
+          "actual": [
+            2,
+            5
+          ],
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,589 @@
+{
+  "at": "2026-12-29T07:32:49.164094+00:00",
+  "routing": {
+    "teacher_only": {
+      "n": 20,
+      "hits": 7,
+      "misses": [
+        {
+          "question": "这段循环为什么这样写？",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "这段循环为什么这样写？",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "请助教讲讲初始化",
+          "level": "stuck",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "TA, explain the first step",
+          "level": "stuck",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "只给一个提示",
+          "level": "stuck",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "Give me a hint",
+          "level": "secure",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "Skeptical classmate, challenge the claim",
+          "level": "new",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "What is an accumulator?",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "What is an accumulator?",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "Could I get a clue?",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "我还是没弄懂，能引导我一下吗？",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "能请质疑型同学举例吗？",
+          "level": "new",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "请分析型同学举例",
+          "level": "secure",
+          "expected": "analysis",
+          "actual": "teacher"
+        }
+      ],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 6,
+        "accuracy": 0.3333
+      }
+    },
+    "history": {
+      "n": 20,
+      "hits": 13,
+      "misses": [
+        {
+          "question": "这段循环为什么这样写？",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "这段循环为什么这样写？",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "What is an accumulator?",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "What is an accumulator?",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "Could I get a clue?",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "我还是没弄懂，能引导我一下吗？",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "能请质疑型同学举例吗？",
+          "level": "new",
+          "expected": "challenge",
+          "actual": "teacher"
+        }
+      ],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 18,
+        "accuracy": 1.0
+      }
+    },
+    "adaptive": {
+      "n": 20,
+      "hits": 17,
+      "misses": [
+        {
+          "question": "Could I get a clue?",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "我还是没弄懂，能引导我一下吗？",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "能请质疑型同学举例吗？",
+          "level": "new",
+          "expected": "challenge",
+          "actual": "teacher"
+        }
+      ],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 18,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "synthetic_history": [
+    {
+      "depth": 2,
+      "previous": {
+        "chars": 4386,
+        "anchor": true
+      },
+      "bounded": {
+        "chars": 1800,
+        "anchor": true
+      }
+    },
+    {
+      "depth": 8,
+      "previous": {
+        "chars": 4386,
+        "anchor": true
+      },
+      "bounded": {
+        "chars": 1800,
+        "anchor": true
+      }
+    },
+    {
+      "depth": 14,
+      "previous": {
+        "chars": 4386,
+        "anchor": true
+      },
+      "bounded": {
+        "chars": 1800,
+        "anchor": true
+      }
+    },
+    {
+      "depth": 20,
+      "previous": {
+        "chars": 4386,
+        "anchor": false
+      },
+      "bounded": {
+        "chars": 1800,
+        "anchor": true
+      }
+    }
+  ],
+  "historical_snapshot": {
+    "learning_jobs": {
+      "completed": 12
+    },
+    "agent_runs": {
+      "cancelled": 2,
+      "success": 84,
+      "interrupted": 4
+    },
+    "turns": [
+      {
+        "kind": "advance",
+        "total": 3,
+        "successes": 3,
+        "timed": 3,
+        "p50_ms": 1073,
+        "p95_ms": 1408
+      },
+      {
+        "kind": "answer",
+        "total": 13,
+        "successes": 13,
+        "timed": 13,
+        "p50_ms": 1139,
+        "p95_ms": 2241
+      },
+      {
+        "kind": "ask",
+        "total": 38,
+        "successes": 36,
+        "timed": 36,
+        "p50_ms": 6137,
+        "p95_ms": 80824
+      },
+      {
+        "kind": "debate",
+        "total": 4,
+        "successes": 4,
+        "timed": 4,
+        "p50_ms": 5960,
+        "p95_ms": 15319
+      },
+      {
+        "kind": "end_discussion",
+        "total": 7,
+        "successes": 6,
+        "timed": 6,
+        "p50_ms": 250,
+        "p95_ms": 537
+      },
+      {
+        "kind": "explain",
+        "total": 8,
+        "successes": 7,
+        "timed": 7,
+        "p50_ms": 1265,
+        "p95_ms": 1911
+      },
+      {
+        "kind": "interactive",
+        "total": 2,
+        "successes": 1,
+        "timed": 1,
+        "p50_ms": 298,
+        "p95_ms": 298
+      },
+      {
+        "kind": "review",
+        "total": 4,
+        "successes": 4,
+        "timed": 4,
+        "p50_ms": 1483,
+        "p95_ms": 1510
+      },
+      {
+        "kind": "whiteboard",
+        "total": 11,
+        "successes": 10,
+        "timed": 10,
+        "p50_ms": 7090,
+        "p95_ms": 14295
+      }
+    ],
+    "assessments": [
+      {
+        "origin": "other_or_unknown",
+        "phase": "assisted",
+        "items": 2,
+        "submissions": 2
+      },
+      {
+        "origin": "other_or_unknown",
+        "phase": "independent",
+        "items": 9,
+        "submissions": 9
+      },
+      {
+        "origin": "other_or_unknown",
+        "phase": "practice",
+        "items": 10,
+        "submissions": 10
+      },
+      {
+        "origin": "other_or_unknown",
+        "phase": "retest",
+        "items": 2,
+        "submissions": 2
+      },
+      {
+        "origin": "other_or_unknown",
+        "phase": "transfer",
+        "items": 1,
+        "submissions": 1
+      },
+      {
+        "origin": "other_or_unknown",
+        "phase": null,
+        "items": 10,
+        "submissions": 10
+      },
+      {
+        "origin": "scripted",
+        "phase": "independent",
+        "items": 2,
+        "submissions": 2
+      },
+      {
+        "origin": "scripted",
+        "phase": "practice",
+        "items": 5,
+        "submissions": 5
+      },
+      {
+        "origin": "scripted",
+        "phase": "retest",
+        "items": 2,
+        "submissions": 2
+      },
+      {
+        "origin": "scripted",
+        "phase": "transfer",
+        "items": 2,
+        "submissions": 2
+      }
+    ]
+  },
+  "new_retrieval_set": {
+    "documents": 40,
+    "queries": 24,
+    "model": "qwen3.7-text-embedding",
+    "metrics": {
+      "bm25": {
+        "hit1": 3,
+        "hit5": 3,
+        "mrr": 0.125
+      },
+      "vector": {
+        "hit1": 24,
+        "hit5": 24,
+        "mrr": 1.0
+      },
+      "rrf": {
+        "hit1": 20,
+        "hit5": 24,
+        "mrr": 0.9062
+      },
+      "hybrid": {
+        "hit1": 23,
+        "hit5": 24,
+        "mrr": 0.9792
+      }
+    },
+    "positions": [
+      {
+        "query": "同分的两人排完还按报名先后吗",
+        "target": 0,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 2,
+        "hybrid": 1
+      },
+      {
+        "query": "Keep the input order of ties",
+        "target": 0,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "哪种排序特性限制辅助空间",
+        "target": 1,
+        "bm25": 1,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "Sorting with little auxiliary memory",
+        "target": 1,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "无权图最少跳数用哪种遍历",
+        "target": 2,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "Traversal by layers in unweighted graphs",
+        "target": 2,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "走到尽头再退回的遍历",
+        "target": 3,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "Which traversal backtracks along a path?",
+        "target": 3,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "为什么加速查找会拖慢插入",
+        "target": 4,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 2,
+        "hybrid": 1
+      },
+      {
+        "query": "What trades faster lookup for slower writes?",
+        "target": 4,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "一组写操作要么都做要么都不做",
+        "target": 5,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "Undo changes when one operation fails",
+        "target": 5,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "收入分布有离群值时用哪个位置量",
+        "target": 6,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "Middle value resistant to outliers",
+        "target": 6,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "求和后按人数平均分配",
+        "target": 7,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 4,
+        "hybrid": 1
+      },
+      {
+        "query": "Sum divided by sample count",
+        "target": 7,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "想把每项都乘二而不改变项数",
+        "target": 8,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 2,
+        "hybrid": 2
+      },
+      {
+        "query": "Transform each array element",
+        "target": 8,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "筛出大于零的数",
+        "target": 9,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "Keep only entries satisfying a predicate",
+        "target": 9,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "如何把整列金额合成一个总数",
+        "target": 10,
+        "bm25": 1,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "Fold values into an accumulator",
+        "target": 10,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "没有元素时忘写初值会怎样",
+        "target": 11,
+        "bm25": 1,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      },
+      {
+        "query": "Why did reducing an empty list throw?",
+        "target": 11,
+        "bm25": null,
+        "vector": 1,
+        "rrf": 1,
+        "hybrid": 1
+      }
+    ]
+  }
+}

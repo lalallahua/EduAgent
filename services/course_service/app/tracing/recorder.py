@@ -1,11 +1,10 @@
 import time
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from typing import Any
 from uuid import UUID, uuid4
 
 from services.course_service.app.db.session import AsyncSessionLocal
 from services.course_service.app.models.trace import Trace, TraceEvent
-
 
 SENSITIVE_KEYS = {
     "password",
@@ -125,7 +124,7 @@ class TraceRecorder:
 
             trace.status = "success"
             trace.output_json = sanitize(output_json)
-            trace.ended_at = datetime.now(timezone.utc)
+            trace.ended_at = datetime.now(UTC)
 
             if started is not None:
                 trace.latency_ms = int(
@@ -156,7 +155,7 @@ class TraceRecorder:
                 "type": type(error).__name__,
                 "message": str(error),
             }
-            trace.ended_at = datetime.now(timezone.utc)
+            trace.ended_at = datetime.now(UTC)
 
             if started is not None:
                 trace.latency_ms = int(

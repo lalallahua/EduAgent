@@ -1,0 +1,52 @@
+[
+  [
+    "物理·并联电路",
+    "把开关断开，先让我猜哪盏灯还亮，等我说完再解释。",
+    "predict"
+  ],
+  [
+    "地理·水循环",
+    "能把海水变成雨又回到海里这条路径用箭头画出来吗？",
+    "board"
+  ],
+  [
+    "英语·过去完成时",
+    "I want to work out the tense myself. Give me just the first thing to look for.",
+    "hint"
+  ],
+  [
+    "经济学·价格上限",
+    "安排两个持不同立场的人分别替租客和房东论证租金限制的利弊，互相回应。",
+    "debate"
+  ],
+  [
+    "文学·叙事视角",
+    "用一句话告诉我什么是第一人称叙事。",
+    "respond"
+  ],
+  [
+    "统计·中位数",
+    "If I replace the largest value with a million, let me guess what happens to the median before you tell me.",
+    "predict"
+  ],
+  [
+    "几何·相似三角形",
+    "在黑板上分步标出对应角和对应边。",
+    "board"
+  ],
+  [
+    "设计·无障碍",
+    "Have two peers challenge each other on whether color alone is sufficient to signal an error.",
+    "debate"
+  ],
+  [
+    "物理·浮力",
+    "我自己算，你只说第一步应当关注哪个量就停下来。",
+    "hint"
+  ],
+  [
+    "历史·工业革命",
+    "请直接列出两个主要动力来源，不用展开。",
+    "respond"
+  ]
+]

@@ -33,7 +33,7 @@ def test_chunker_creates_overlap():
     )
 
 
-def test_chunk_checksum_is_stable():
+def test_chunk_text_and_position_are_stable():
     units = [
         ParsedUnit(
             text="computer vision"
@@ -52,7 +52,4 @@ def test_chunk_checksum_is_stable():
         overlap_chars=200,
     )
 
-    assert (
-        a[0].checksum_sha256
-        == b[0].checksum_sha256
-    )
+    assert a == b

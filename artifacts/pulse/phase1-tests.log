@@ -1,0 +1,9 @@
+........................................................................ [ 65%]
+......................................                                   [100%]
+=============================== warnings summary ===============================
+.venv/lib64/python3.11/site-packages/starlette/formparsers.py:12
+  /data/EduAgent/tmp/rise/.venv/lib64/python3.11/site-packages/starlette/formparsers.py:12: PendingDeprecationWarning: Please use `import python_multipart` instead.
+    import multipart
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+110 passed, 1 warning in 9.07s

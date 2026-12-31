@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-29T12:12:49.530152+00:00",
+  "path": "Next.js :3000 /api/eduagent -> gateway -> agent",
+  "account": "disposable fixture",
+  "learn": 200,
+  "unauthenticated": 401,
+  "register": 201,
+  "login": 200,
+  "catalog_size": 2,
+  "scenes": 6,
+  "outline": 6,
+  "no_quiz_or_pbl_payload": true,
+  "sse_completed": true,
+  "trace": {
+    "status": "success",
+    "steps": [
+      "state_receptor",
+      "pedagogical_controller",
+      "agent_router",
+      "collect_tools",
+      "execute",
+      "outcome_analyzer"
+    ],
+    "history_chars": 0,
+    "elapsed": 339,
+    "usage": {
+      "steps": 6,
+      "tools": 1,
+      "tokens": 0,
+      "retries": 0,
+      "seconds": 0.1602707160054706
+    }
+  },
+  "advanced": true,
+  "logout": 204,
+  "removed_test_user": 1
+}

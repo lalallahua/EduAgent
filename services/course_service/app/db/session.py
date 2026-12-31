@@ -8,10 +8,10 @@ from sqlalchemy.ext.asyncio import (
 
 from services.course_service.app.core.config import settings
 
-
 engine = create_async_engine(
     settings.database_url,
     pool_pre_ping=True,
+    hide_parameters=True,
 )
 
 AsyncSessionLocal = async_sessionmaker(

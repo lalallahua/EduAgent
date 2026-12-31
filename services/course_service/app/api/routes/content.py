@@ -1,4 +1,3 @@
-from typing import Annotated
 from uuid import UUID
 
 from fastapi import (
@@ -21,12 +20,12 @@ from services.course_service.app.schemas.scene import (
     SceneCreate,
     SceneRead,
 )
-from services.course_service.app.tracing.recorder import (
-    trace_recorder,
-)
-
 from services.course_service.app.services.course_document import (
     assemble_course_document,
+)
+from services.course_service.app.services.scene_revision import require_draft
+from services.course_service.app.tracing.recorder import (
+    trace_recorder,
 )
 
 router = APIRouter()
@@ -77,6 +76,8 @@ async def create_chapter(
             status_code=404,
             detail="Course version not found",
         )
+
+    await require_draft(db, version_id, for_update=True)
 
     trace_id = await trace_recorder.start(
         trace_id=trace_id,
@@ -171,6 +172,8 @@ async def create_scene(
             status_code=404,
             detail="Chapter not found",
         )
+
+    await require_draft(db, chapter.version_id, for_update=True)
 
     trace_id = await trace_recorder.start(
         trace_id=trace_id,

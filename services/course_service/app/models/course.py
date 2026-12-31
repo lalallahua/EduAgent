@@ -28,6 +28,8 @@ class User(Base, TimestampMixin):
         nullable=False,
     )
 
+    avatar_key: Mapped[str | None] = mapped_column(Text, nullable=True)
+
     display_name: Mapped[str] = mapped_column(
         String(120),
         nullable=False,
@@ -125,6 +127,8 @@ class CourseVersion(Base, TimestampMixin):
         nullable=False,
     )
 
+    generation_metadata: Mapped[dict] = mapped_column(JSONB, nullable=False, default=dict)
+
     dsl_version: Mapped[str] = mapped_column(
         String(16),
         default="0.1",
@@ -213,6 +217,8 @@ class Scene(Base, TimestampMixin):
         nullable=False,
     )
 
+    content_locale: Mapped[str | None] = mapped_column(String(8), nullable=True)
+
     revision: Mapped[int] = mapped_column(
         Integer,
         default=1,
@@ -240,6 +246,17 @@ class ScenePayload(Base, TimestampMixin):
         nullable=False,
         default=dict,
     )
+
+
+class SceneLocalization(Base):
+    __tablename__ = "scene_localizations"
+
+    scene_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("scenes.id", ondelete="CASCADE"), primary_key=True,
+    )
+    revision: Mapped[int] = mapped_column(primary_key=True)
+    locale: Mapped[str] = mapped_column(String(8), primary_key=True)
+    snapshot: Mapped[dict] = mapped_column(JSONB)
 
 
 class SceneRevision(Base, TimestampMixin):

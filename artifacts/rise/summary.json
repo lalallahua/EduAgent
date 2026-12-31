@@ -1,0 +1,46 @@
+{
+  "origin": "scripted",
+  "n": 12,
+  "successful": 12,
+  "first_ms": {
+    "n": 12,
+    "p50": 6335.5,
+    "p95": 8690
+  },
+  "elapsed_ms": {
+    "n": 12,
+    "p50": 8802.0,
+    "p95": 22700
+  },
+  "tokens": {
+    "n": 12,
+    "p50": 2381.0,
+    "p95": 6983
+  },
+  "by_task": {
+    "director": {
+      "n": 3,
+      "p50": 9364,
+      "p95": 9527
+    },
+    "learner_request": {
+      "n": 3,
+      "p50": 7240,
+      "p95": 8727
+    },
+    "student_requested_debate": {
+      "n": 3,
+      "p50": 20713,
+      "p95": 22700
+    },
+    "workspace_check": {
+      "n": 3,
+      "p50": 239,
+      "p95": 366
+    }
+  },
+  "debates": 3,
+  "distinct_replies": 3,
+  "moderated": 3,
+  "three_speakers": 2
+}

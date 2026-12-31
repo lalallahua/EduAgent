@@ -1,0 +1,18 @@
+{
+  "trace": "05686303-0a04-4dd1-b88d-09d36d0302cf",
+  "paragraphs": [
+    5,
+    5,
+    5,
+    5
+  ],
+  "elapsed_ms": 15125,
+  "calls": [
+    {
+      "status": "success",
+      "latency_ms": 15060,
+      "model": "qwen4-max",
+      "task": "code_narration"
+    }
+  ]
+}

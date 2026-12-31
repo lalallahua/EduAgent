@@ -1,0 +1,19 @@
+{
+  "fixture": "isolated account, real classroom service",
+  "errors": [],
+  "calls": [
+    "whiteboard",
+    "interactive"
+  ],
+  "reflow": 1,
+  "graphic": 1,
+  "highlight": [
+    "3.97987%"
+  ],
+  "completed": true,
+  "advanced": true,
+  "audio": true,
+  "parameter": "4",
+  "points": 3,
+  "prediction": true
+}

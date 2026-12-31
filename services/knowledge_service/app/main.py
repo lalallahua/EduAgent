@@ -1,16 +1,15 @@
 from fastapi import FastAPI
 
 # Register shared Course tables for FK metadata.
-import services.course_service.app.models  # noqa: F401
+import services.course_service.app.models
 import services.knowledge_service.app.models  # noqa: F401
-
 from services.knowledge_service.app.api.routes.materials import (
     router as materials_router,
 )
 from services.knowledge_service.app.api.routes.search import (
     router as search_router,
 )
-
+from services.knowledge_service.app.api.routes.sharing import router as sharing_router
 
 app = FastAPI(
     title="EduAgent Knowledge Service",
@@ -35,3 +34,4 @@ app.include_router(
     search_router,
     tags=["knowledge"],
 )
+app.include_router(sharing_router)

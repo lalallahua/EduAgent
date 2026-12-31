@@ -1,0 +1,133 @@
+{
+  "unit": "one classroom session",
+  "turns": [
+    {
+      "actual": "assistant",
+      "strategy": "diagnose",
+      "signal": "unresolved_error",
+      "milliseconds": 5644,
+      "roles": {},
+      "actions": [
+        "speak"
+      ],
+      "replay": {
+        "teacher_only": {
+          "speaker": "teacher",
+          "method": "direct"
+        },
+        "history": {
+          "speaker": "teacher",
+          "method": "direct"
+        },
+        "adaptive": {
+          "speaker": "assistant",
+          "method": "diagnose"
+        }
+      }
+    },
+    {
+      "actual": "assistant",
+      "strategy": "diagnose",
+      "signal": "unresolved_error",
+      "milliseconds": 6153,
+      "roles": {
+        "assistant": 1
+      },
+      "actions": [
+        "speak",
+        "write",
+        "write",
+        "write",
+        "write"
+      ],
+      "replay": {
+        "teacher_only": {
+          "speaker": "teacher",
+          "method": "worked"
+        },
+        "history": {
+          "speaker": "teacher",
+          "method": "worked"
+        },
+        "adaptive": {
+          "speaker": "assistant",
+          "method": "diagnose"
+        }
+      }
+    },
+    {
+      "actual": "analysis",
+      "strategy": "compare",
+      "signal": "competing_explanations",
+      "milliseconds": 15319,
+      "roles": {},
+      "actions": [
+        "speak",
+        "speak"
+      ],
+      "replay": {
+        "teacher_only": {
+          "speaker": "teacher",
+          "method": "compare"
+        },
+        "history": {
+          "speaker": "analysis",
+          "method": "compare"
+        },
+        "adaptive": {
+          "speaker": "analysis",
+          "method": "compare"
+        }
+      }
+    }
+  ],
+  "routing_changes_vs_adaptive": {
+    "teacher_only": 3,
+    "history": 2
+  },
+  "observations": {
+    "independent": 2,
+    "practice": 5,
+    "retest": 2,
+    "transfer": 2
+  },
+  "practice_scores": [
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "first_unassisted_pairs": [
+    {
+      "phase": "retest",
+      "before": 0.0,
+      "after": 1.0,
+      "delta": 1.0,
+      "method": "diagnose"
+    },
+    {
+      "phase": "transfer",
+      "before": 0.0,
+      "after": 1.0,
+      "delta": 1.0,
+      "method": "diagnose"
+    },
+    {
+      "phase": "retest",
+      "before": 1.0,
+      "after": 1.0,
+      "delta": 0.0,
+      "method": "compare"
+    },
+    {
+      "phase": "transfer",
+      "before": 1.0,
+      "after": 1.0,
+      "delta": 0.0,
+      "method": "compare"
+    }
+  ],
+  "limits": "Policy replay measures decision changes only. Within-session score differences are descriptive.",
+  "submission_origin": "scripted"
+}

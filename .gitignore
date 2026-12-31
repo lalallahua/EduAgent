@@ -25,6 +25,7 @@ coverage/
 # ========================
 .env
 .env.local
+/_txt_remenmber/
 .env.*.local
 
 # Keep example env
@@ -62,17 +63,24 @@ exports/
 # ========================
 docker-data/
 
-# Local secrets
-.env
-.env.local
-
 # Local database backups
 backups/
 *.dump
 
-# Python cache
-__pycache__/
-*.py[cod]
+# Local handover notes, credentials and database snapshots
+/EduAgent_Codex接手指南.md
+/EduAgent_项目需求与交接.md
+/docs/EduAgent_项目需求与交接.md
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.sqlite*
+*.db
+*.bak
+*.backup
+*.tsbuildinfo
 
-# Next.js
-.next/
+# Keep private captures and ad-hoc exports local. Add reviewed samples explicitly.
+/artifacts/

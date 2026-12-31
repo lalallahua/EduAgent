@@ -1,0 +1,310 @@
+{
+  "at": "2026-12-29T07:44:28.930791+00:00",
+  "routing": {
+    "teacher_only": {
+      "n": 20,
+      "hits": 7,
+      "misses": [
+        {
+          "question": "这段循环为什么这样写？",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "这段循环为什么这样写？",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "请助教讲讲初始化",
+          "level": "stuck",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "TA, explain the first step",
+          "level": "stuck",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "只给一个提示",
+          "level": "stuck",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "Give me a hint",
+          "level": "secure",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "Skeptical classmate, challenge the claim",
+          "level": "new",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "What is an accumulator?",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "What is an accumulator?",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "Could I get a clue?",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "我还是没弄懂，能引导我一下吗？",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "能请质疑型同学举例吗？",
+          "level": "new",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "请分析型同学举例",
+          "level": "secure",
+          "expected": "analysis",
+          "actual": "teacher"
+        }
+      ],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 6,
+        "accuracy": 0.3333
+      }
+    },
+    "history": {
+      "n": 20,
+      "hits": 16,
+      "misses": [
+        {
+          "question": "这段循环为什么这样写？",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "这段循环为什么这样写？",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "What is an accumulator?",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        },
+        {
+          "question": "What is an accumulator?",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        }
+      ],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 18,
+        "accuracy": 1.0
+      }
+    },
+    "adaptive": {
+      "n": 20,
+      "hits": 20,
+      "misses": [],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 18,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "phrase_probe": {
+    "teacher_only": {
+      "n": 10,
+      "hits": 3,
+      "misses": [
+        {
+          "question": "请引导我做第一步",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "May I have a clue before I try?",
+          "level": "secure",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "能请分析型同学说说吗",
+          "level": "new",
+          "expected": "analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "I have no clue how to begin",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "我有点卡住了",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "Explain the loop",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "Explain the loop",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        }
+      ],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 6,
+        "accuracy": 0.3333
+      }
+    },
+    "history": {
+      "n": 10,
+      "hits": 5,
+      "misses": [
+        {
+          "question": "Why must the teacher give a hint?",
+          "level": "new",
+          "expected": "teacher",
+          "actual": "assistant"
+        },
+        {
+          "question": "I have no clue how to begin",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "我有点卡住了",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "Explain the loop",
+          "level": "stuck",
+          "expected": "assistant+analysis",
+          "actual": "teacher"
+        },
+        {
+          "question": "Explain the loop",
+          "level": "secure",
+          "expected": "challenge",
+          "actual": "teacher"
+        }
+      ],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 18,
+        "accuracy": 1.0
+      }
+    },
+    "adaptive": {
+      "n": 10,
+      "hits": 7,
+      "misses": [
+        {
+          "question": "Why must the teacher give a hint?",
+          "level": "new",
+          "expected": "teacher",
+          "actual": "assistant"
+        },
+        {
+          "question": "I have no clue how to begin",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        },
+        {
+          "question": "我有点卡住了",
+          "level": "new",
+          "expected": "assistant",
+          "actual": "teacher"
+        }
+      ],
+      "prior_single_speaker_set": {
+        "samples": 18,
+        "hits": 18,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "synthetic_history": [
+    {
+      "depth": 2,
+      "previous": {
+        "chars": 4386,
+        "anchor": true
+      },
+      "bounded": {
+        "chars": 1800,
+        "anchor": true
+      }
+    },
+    {
+      "depth": 8,
+      "previous": {
+        "chars": 4386,
+        "anchor": true
+      },
+      "bounded": {
+        "chars": 1800,
+        "anchor": true
+      }
+    },
+    {
+      "depth": 14,
+      "previous": {
+        "chars": 4386,
+        "anchor": true
+      },
+      "bounded": {
+        "chars": 1800,
+        "anchor": true
+      }
+    },
+    {
+      "depth": 20,
+      "previous": {
+        "chars": 4386,
+        "anchor": false
+      },
+      "bounded": {
+        "chars": 1800,
+        "anchor": true
+      }
+    }
+  ]
+}

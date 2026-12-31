@@ -1,0 +1,12 @@
+{
+  "origin": "scripted",
+  "before": 18,
+  "after": 19,
+  "undo": true,
+  "replaced": true,
+  "deleted": true,
+  "version": "8f55996a-0454-43f0-994a-6c1262141b2d",
+  "lab": "04a68707-4f5c-463b-aeb5-b286ddeb7326",
+  "mode": "sum",
+  "project": "8dd7e2ff-fa58-4411-bce2-1142f923e84a"
+}

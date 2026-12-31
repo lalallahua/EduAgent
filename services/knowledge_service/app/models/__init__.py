@@ -9,9 +9,9 @@ from services.knowledge_service.app.models.knowledge import (
 
 __all__ = [
     "Asset",
+    "EvidenceRef",
     "Material",
-    "MaterialExtraction",
     "MaterialChunk",
     "MaterialEmbedding",
-    "EvidenceRef",
+    "MaterialExtraction",
 ]

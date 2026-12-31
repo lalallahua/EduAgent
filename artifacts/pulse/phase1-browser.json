@@ -1,0 +1,13 @@
+{
+  "fixture": "isolated account, real classroom service",
+  "errors": [],
+  "calls": [
+    "initiative"
+  ],
+  "completed": true,
+  "advanced": true,
+  "speakers": 2,
+  "humanRequest": false,
+  "trace": "d03ca510-add7-47a1-91fe-fd3f57d28522",
+  "reload": true
+}

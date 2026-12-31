@@ -1,0 +1,17 @@
+{
+  "background": "#FFFFFF",
+  "surface": "#193C3A",
+  "ink": "#172C2B",
+  "muted": "#536462",
+  "accent": "#006B5D",
+  "accent_light": "#ACDDD3",
+  "white": "#FFFFFF",
+  "font": "Noto Sans CJK SC",
+  "canvas": {
+    "headingSize": 24,
+    "fillPaddingX": 8,
+    "fillPaddingY": 4,
+    "sourceScale": 0.95,
+    "sourceFooter": { "x": 55, "y": 513, "width": 795, "height": 23, "fontSize": 11 }
+  }
+}

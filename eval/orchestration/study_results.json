@@ -1,0 +1,780 @@
+{
+  "model": "qwen3.7-text-embedding",
+  "paired": {
+    "vector": {
+      "improved": 1,
+      "declined": 1
+    },
+    "rrf": {
+      "improved": 3,
+      "declined": 1
+    }
+  },
+  "lesson_page_mrr": {
+    "vector": 0.9444,
+    "bm25": 0.7847,
+    "rrf": 0.9444,
+    "hybrid": 0.9653
+  },
+  "documents": 52,
+  "positions": [
+    {
+      "query": "如何用光合成黄色",
+      "expected": 0,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Which lights make yellow?",
+      "expected": 0,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "印刷时的四种油墨",
+      "expected": 1,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Which inks are used for printing?",
+      "expected": 1,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "8 位像素最大值",
+      "expected": 2,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 3,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Largest unsigned byte",
+      "expected": 2,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "每英寸像素如何衡量",
+      "expected": 3,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "How is pixel density measured?",
+      "expected": 3,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "返回函数怎么访问外层变量",
+      "expected": 4,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "What captures a local variable?",
+      "expected": 4,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "如何包装函数来扩展功能",
+      "expected": 5,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "How do decorators work?",
+      "expected": 5,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "yield 为什么能暂停",
+      "expected": 6,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Which keyword suspends a generator?",
+      "expected": 6,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "哪种结构后进先出",
+      "expected": 7,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Last in first out",
+      "expected": 7,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "先进先出的请求结构",
+      "expected": 8,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Which structure processes arrivals in order?",
+      "expected": 8,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "有序数组如何折半搜索",
+      "expected": 9,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Halving the search space",
+      "expected": 9,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "最小化损失时如何更新参数",
+      "expected": 10,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Which way do we step to lower loss?",
+      "expected": 10,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "注意力中的键有什么作用",
+      "expected": 11,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "What weights values by query similarity?",
+      "expected": 11,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "四点等距取小下标",
+      "expected": 12,
+      "source": "fixed",
+      "vector": 4,
+      "bm25": 4,
+      "rrf": 4,
+      "hybrid": 4
+    },
+    {
+      "query": "Nearest neighbor with a tie",
+      "expected": 12,
+      "source": "fixed",
+      "vector": 3,
+      "bm25": null,
+      "rrf": 3,
+      "hybrid": 3
+    },
+    {
+      "query": "查询点在中心如何加权",
+      "expected": 13,
+      "source": "fixed",
+      "vector": 4,
+      "bm25": 3,
+      "rrf": 3,
+      "hybrid": 5
+    },
+    {
+      "query": "Bilinear interpolation at midpoint",
+      "expected": 13,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "MSE 的定义",
+      "expected": 14,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 7,
+      "rrf": 3,
+      "hybrid": 1
+    },
+    {
+      "query": "Mean squared error definition",
+      "expected": 14,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "RMSE 为何与原数据单位一致",
+      "expected": 15,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Root of mean squared error",
+      "expected": 15,
+      "source": "fixed",
+      "vector": 2,
+      "bm25": null,
+      "rrf": 2,
+      "hybrid": 2
+    },
+    {
+      "query": "MAE 怎么算",
+      "expected": 16,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Average absolute deviation of predictions",
+      "expected": 16,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "16 位像素最大值",
+      "expected": 17,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Maximum for a 16-bit unsigned value",
+      "expected": 17,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 3,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "8 位有符号整数最大值",
+      "expected": 18,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Maximum signed 8-bit value",
+      "expected": 18,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 2,
+      "rrf": 2,
+      "hybrid": 1
+    },
+    {
+      "query": "OpenCV的蓝通道位置",
+      "expected": 19,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Where does BGR put blue?",
+      "expected": 19,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "委托其他生成器的语法",
+      "expected": 20,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Delegating to another generator",
+      "expected": 20,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "函数返回后栈帧如何变化",
+      "expected": 21,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Lifetime of ordinary stack frames",
+      "expected": 21,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "允许两头入队和出队",
+      "expected": 22,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Insert and remove at either end",
+      "expected": 22,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "步长过大损失不降",
+      "expected": 23,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Overshooting with large learning rate",
+      "expected": 23,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "RGB转灰度中的0.587",
+      "expected": 24,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Coefficient for green in luminance",
+      "expected": 24,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "预测为正的有多少正确",
+      "expected": 25,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 2,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Which metric penalizes false positives?",
+      "expected": 25,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "实际正类找回了多少",
+      "expected": 26,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Which metric measures missed positives?",
+      "expected": 26,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "查准和查全的调和平均",
+      "expected": 27,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Harmonic mean of precision and recall",
+      "expected": 27,
+      "source": "fixed",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Where does the point (0.5,0.5) lie relative to the four cell coordinates?",
+      "expected": 28,
+      "source": "sampling-white#3",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "请定位演算最近邻并列时如何选到100的步骤。",
+      "expected": 29,
+      "source": "sampling-white#4",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "找出第一章给100、200、150和125四个候选值的测验。",
+      "expected": 30,
+      "source": "sampling-white#5",
+      "vector": 1,
+      "bm25": 2,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "我想做取整规则演练，哪里布置这项动手任务？",
+      "expected": 31,
+      "source": "sampling-white#6",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "为什么有人主张用遇半取偶替代固定选左上角？",
+      "expected": 32,
+      "source": "sampling-white#7",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "换成 H 矩阵，上排灰度 30 和 90 的独立题在哪？",
+      "expected": 33,
+      "source": "sampling-white#8",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "推导四邻点的加权和为什么等于125。",
+      "expected": 34,
+      "source": "sampling-white#10",
+      "vector": 1,
+      "bm25": 2,
+      "rrf": 2,
+      "hybrid": 1
+    },
+    {
+      "query": "哪张课件并排展示两种采样的结果相差多少灰度级？",
+      "expected": 35,
+      "source": "sampling-white#11",
+      "vector": 1,
+      "bm25": 3,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "查找包括112.5这个干扰选项的四点均权题。",
+      "expected": 36,
+      "source": "sampling-white#12",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Which exercise requires drawing a two-bar comparison?",
+      "expected": 37,
+      "source": "sampling-white#13",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "放大图像既要避免锯齿又要保留测量值，这个取舍在哪里讨论？",
+      "expected": 38,
+      "source": "sampling-white#14",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "查询点不在中心而在 Q=(0,0.5) 的插值题。",
+      "expected": 39,
+      "source": "sampling-white#15",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Which page defines both errors with a summation and a square root?",
+      "expected": 40,
+      "source": "measure-mse#3",
+      "vector": 6,
+      "bm25": null,
+      "rrf": 6,
+      "hybrid": 6
+    },
+    {
+      "query": "请找出将原图10和20代入算出均方根误差的完整演算。",
+      "expected": 41,
+      "source": "measure-mse#4",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "哪道题把 MSE=20，RMSE≈4.472 列为备选答案？",
+      "expected": 42,
+      "source": "measure-mse#5",
+      "vector": 2,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Hand calculation with a reconstructed triple of 33, 44 and 70.",
+      "expected": 43,
+      "source": "measure-mse#6",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "优化时处处可导和汇报时单位直观，如何选择指标？",
+      "expected": 44,
+      "source": "measure-mse#7",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "找原始值为 5 和 25 的复答题。",
+      "expected": 45,
+      "source": "measure-mse#8",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "原图支路为什么保持不变，合并时如何对齐下标？",
+      "expected": 46,
+      "source": "measure-mse#10",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "图表中第二个像素的平方偏差是第一个的几倍？",
+      "expected": 47,
+      "source": "measure-mse#11",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "关于两个分支应该先求差还是先合并的选择题。",
+      "expected": 48,
+      "source": "measure-mse#12",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "Recreate the four-node pipeline and predict new values in an exercise.",
+      "expected": 49,
+      "source": "measure-mse#13",
+      "vector": 1,
+      "bm25": null,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "改用 MAE 能否防止单个像素主导损失？",
+      "expected": 50,
+      "source": "measure-mse#14",
+      "vector": 1,
+      "bm25": 2,
+      "rrf": 1,
+      "hybrid": 1
+    },
+    {
+      "query": "重建结果为33和46的双支路独立题。",
+      "expected": 51,
+      "source": "measure-mse#15",
+      "vector": 1,
+      "bm25": 1,
+      "rrf": 1,
+      "hybrid": 1
+    }
+  ],
+  "retrieval": {
+    "vector": {
+      "samples": 80,
+      "recall5": 0.9875,
+      "mrr": 0.95,
+      "ndcg5": 0.9578
+    },
+    "bm25": {
+      "samples": 80,
+      "recall5": 0.6375,
+      "mrr": 0.5653,
+      "ndcg5": 0.5823
+    },
+    "rrf": {
+      "samples": 80,
+      "recall5": 0.9875,
+      "mrr": 0.9365,
+      "ndcg5": 0.9478
+    },
+    "hybrid": {
+      "samples": 80,
+      "recall5": 0.9875,
+      "mrr": 0.9556,
+      "ndcg5": 0.9619
+    }
+  },
+  "routing": {
+    "teacher_only": {
+      "samples": 18,
+      "hits": 6,
+      "accuracy": 0.3333
+    },
+    "adaptive": {
+      "samples": 18,
+      "hits": 18,
+      "accuracy": 1.0
+    }
+  }
+}

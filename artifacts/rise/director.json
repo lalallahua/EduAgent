@@ -1,0 +1,90 @@
+{
+  "summary": {
+    "rule": 1,
+    "actual": 8,
+    "p50": 3319.5,
+    "p95": 4633
+  },
+  "cases": [
+    {
+      "request": "不用给答案，能给我一点思路吗？",
+      "expected": "hint",
+      "rule": "respond",
+      "actual": "hint",
+      "source": "director",
+      "error": null,
+      "ms": 4633,
+      "tokens": 370
+    },
+    {
+      "request": "我还是觉得循环次数等于和，请组织正反两方讨论。",
+      "expected": "debate",
+      "rule": "respond",
+      "actual": "debate",
+      "source": "director",
+      "error": null,
+      "ms": 3390,
+      "tokens": 384
+    },
+    {
+      "request": "想看你在白板逐行画一下变量如何变化。",
+      "expected": "board",
+      "rule": "respond",
+      "actual": "board",
+      "source": "director",
+      "error": null,
+      "ms": 3363,
+      "tokens": 385
+    },
+    {
+      "request": "别先解释，先让我猜下一次会发生什么。",
+      "expected": "predict",
+      "rule": "respond",
+      "actual": "predict",
+      "source": "director",
+      "error": null,
+      "ms": 3437,
+      "tokens": 387
+    },
+    {
+      "request": "Please let two classmates argue for and against avoiding an initial value.",
+      "expected": "debate",
+      "rule": "respond",
+      "actual": "debate",
+      "source": "director",
+      "error": null,
+      "ms": 3276,
+      "tokens": 379
+    },
+    {
+      "request": "Draw the running total for three numbers on your board.",
+      "expected": "board",
+      "rule": "respond",
+      "actual": "board",
+      "source": "director",
+      "error": null,
+      "ms": 3117,
+      "tokens": 381
+    },
+    {
+      "request": "Can you nudge me towards the solution?",
+      "expected": "hint",
+      "rule": "hint",
+      "actual": "hint",
+      "source": "protected",
+      "error": null,
+      "ms": 0,
+      "tokens": 0
+    },
+    {
+      "request": "Let me predict the result before you explain it.",
+      "expected": "predict",
+      "rule": "respond",
+      "actual": "predict",
+      "source": "director",
+      "error": null,
+      "ms": 3046,
+      "tokens": 376
+    }
+  ]
+}
